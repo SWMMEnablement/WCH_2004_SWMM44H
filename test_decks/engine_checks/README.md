@@ -1,6 +1,6 @@
-# Engine checks for the SWMM 4.4H Lean findings (stages 23 to 27)
+# Engine checks for the SWMM 4.4H Lean findings (stages 23 to 28)
 
-Small made-up decks and scripts behind findings 52 to 63 of *SWMM 4.4H in Lean: running findings*.
+Small made-up decks and scripts behind findings 52 to 66 of *SWMM 4.4H in Lean: running findings*.
 Each folder builds a stock engine and, where there is one, a patched copy, runs both, and writes
 `results.txt`. The `results.txt` files here are from gfortran 13.3 on Linux.
 
@@ -29,6 +29,14 @@ The patches touch only those copies.
 | `dates/` | `sh dates/run.sh $SWMM4_HOME/build` | 60 | JDATE, KDATE, DATED on every day 1890-2110: 1900 and 2100 taken as leap years |
 | `psi/` | `sh psi/run.sh` | 61 | Transport PSI logged on every call for six shapes against geometry; a full modified basket-handle conduit reads a stale DEPTH (NaN in the iteration), fixed by `fix_depth10.sed`. `bash psi/dpsi.sh` (63): the Newton slope DPSI is 1.95 times the geometry's for round-bottom conduits and 0.8% low for trapezoids; `fix_dpsi.sed` corrects both |
 | `tidefile/` | `sh tidefile/run.sh` | 62 | A tide read from a file (NTIDE 6) has no date (`tjulday` is never set): the run stops at the file's first midnight; `fix_both.sed` (date and a double-precision clock) matches NTIDE 5 to 0.010 ft |
+
+Stage 28:
+
+| Folder | Run | Finding | What it shows |
+|---|---|---|---|
+| `finda/` | `sh finda/run.sh` | (cleared) | FINDA, flow ratio to area, lands on the shape tables of types 1 and 3-9 |
+| `natural/` | `sh natural/run.sh` | (cleared) | A type 16 natural channel of four HEC-2 points routes like the type 13 trapezoid it describes |
+| `transwq/` | `bash transwq/run.sh ../../WCH_2004` | 64-66 | The shipped linked-DO deck: QUALPARM's settling width carries the last call's depth (`fix_qualparm.sed`); per-element lines labeled F6 are rejected and F4 crashes the echo (`fix_f6.sed`); wind units (`fix_wind.sed`) |
 
 Helpers: `deck.py` (Runoff decks), `extran/xdeck.py` (Extran decks), `tstor/tdeck.py` (Transport decks).
 

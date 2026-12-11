@@ -1,0 +1,20 @@
+== QUALPARM harness (rectangle; expected settling depth = A/width): call, DBARSETL, ASSETL, DBAR, WAVG
+1 ft deep, 4 ft wide:
+  1  1.000000E+00  4.000000E+03  1.000000E+00  4.000000E+00
+  2  8.000000E-01  5.000000E+03  1.000000E+00  4.000000E+00
+  3  8.000000E-01  5.000000E+03  1.000000E+00  4.000000E+00
+2 ft deep, 10 ft wide:
+  1  2.000000E+00  1.000000E+04  2.000000E+00  1.000000E+01
+  2  1.666667E+00  1.200000E+04  2.000000E+00  1.000000E+01
+  3  1.666667E+00  1.200000E+04  2.000000E+00  1.000000E+01
+WQ_base build: CBOD settled 6.778E+02, NBOD settled 7.953E+01, reaeration 1.486E+03
+WQ_base build_qp: CBOD settled 6.482E+02, NBOD settled 7.539E+01, reaeration 1.499E+03
+WQ_F6 build: CBOD settled , NBOD settled , reaeration ;  ==> Run ended due to input error(s) in either the 
+WQ_F4 build: CBOD settled , NBOD settled , reaeration ; Fortran runtime error: Expected INTEGER for item 10 in formatted transfer, got REAL
+WQ_F6 build_f6: CBOD settled 6.778E+02, NBOD settled 7.953E+01, reaeration 1.486E+03
+WQ_F4 build_f6: CBOD settled 6.778E+02, NBOD settled 7.953E+01, reaeration 1.486E+03
+WQ_F6 build_f6w: CBOD settled 6.778E+02, NBOD settled 7.953E+01, reaeration 1.486E+03
+WQ_F4 build_f6w: CBOD settled 6.778E+02, NBOD settled 7.953E+01, reaeration 1.486E+03
+== REAERATE, 10 ft deep, 0.05 ft/s, 20 C: wind ft/s, K2 flow, K2 wind, K2 used (1/day)
+   4.572  1.0470E-06  8.9559E-02  8.9559E-02
+  15.000  1.0470E-06  3.2321E-01  3.2321E-01

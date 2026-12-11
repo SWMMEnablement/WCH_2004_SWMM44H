@@ -1,0 +1,8 @@
+      PROGRAM PRTAB
+      INCLUDE 'TAPES.INC'
+      INCLUDE 'TABLES.INC'
+      EXTERNAL TRBLK
+      DO 10 N = 1,9
+      DO 10 I = 1,51
+   10 WRITE(*,'(2I4,1P,2E16.8)') N,I,ANORM(N,I),QNORM(N,I)
+      END
