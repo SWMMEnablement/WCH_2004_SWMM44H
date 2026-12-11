@@ -48,6 +48,7 @@ Stage 28:
 | `weir74/` | `sh weir74/run.sh` | 74 | A per-step water ledger for T2's overflow weir: 112,526 of 112,544 ft3 is lost in steps that end with the chamber flagged surcharged at its crown depth, where the routing skips it; a trial patch (`fix_drop.sed`) removes that loss but makes water when the manhole floods |
 | `route45/` | `sh route45/run.sh <january5_2003_examples>` | 45 | A trial patch carrying ROUTE's unmet balance into the next step: lift-station decks close to under 0.3%, but TRANS37 goes from 2.5% to -17%; not offered |
 | `earthinfo/` | `sh earthinfo/run.sh ../../WCH_2004` | 75, 76 | The EarthInfo samples printed in RAIN.doc.txt, raw and processed: processed files lose their first day (`fix_first_record.sed`); an hourly gage cannot be added to an existing file (`fix_hourly_check.sed`) |
+| `weir74b/` | `sh weir74b/run.sh [january5_2003_examples]` | 74 | A fix: BOUND adds a weir's dQ/dH to the surcharge denominator only when the weir runs as an orifice; `fix_dqdh.sed` adds 1.5 Q/H for a free weir (ISOL 0, 1). T2 with the creek low: 7.06 to 32.88% lost becomes -0.03 to 0.52% for three weir types, four crests, manhole areas and a 1 s step; 162 of the 164 Extran decks of 2003 are unchanged, the other two move in the fourth figure |
 
 Helpers: `deck.py` (Runoff decks), `extran/xdeck.py` (Extran decks), `tstor/tdeck.py` (Transport decks).
 

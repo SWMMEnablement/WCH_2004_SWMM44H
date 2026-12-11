@@ -1,0 +1,54 @@
+== ledger, crest 2.0 ft (water neither out nor stored, by junction 30's state)
+-- ledger
+steps 4319, water unaccounted 112544 ft3
+  junction 30 surcharged, held at the crown          112526 ft3
+  junction 30 free                                      584 ft3
+  junction 30 surcharged                               -565 ft3
+  largest: 7210 s, 153.2 ft3, depth 1.9200 from 1.9200
+  largest: 7200 s, 153.2 ft3, depth 1.9200 from 1.9200
+  largest: 7220 s, 153.2 ft3, depth 1.9200 from 1.9200
+-- ledger74
+steps 4319, water unaccounted -138 ft3
+  junction 30 surcharged                              -1171 ft3
+  junction 30 free                                     1033 ft3
+  largest: 4760 s, -22.7 ft3, depth 2.3213 from 2.3191
+  largest: 4750 s, -20.6 ft3, depth 2.3191 from 2.3169
+  largest: 4730 s, -16.2 ft3, depth 2.3147 from 2.3125
+== continuity / junction 30 max elevation: stock, fix, fix with weir-type exponent, fix with stay
+KWEIR 1, crest 1.0 ft: -0.03% / 101.80 ft | -0.03% / 101.80 ft | -0.03% / 101.80 ft | -0.03% / 101.80 ft
+KWEIR 1, crest 1.5 ft: 7.06% / 102.09 ft | -0.03% / 102.27 ft | -0.03% / 102.27 ft | -0.03% / 102.27 ft
+KWEIR 1, crest 2.0 ft: 28.17% / 102.18 ft | -0.03% / 102.75 ft | -0.03% / 102.75 ft | -0.03% / 102.75 ft
+KWEIR 1, crest 2.5 ft: 32.88% / 110.18 ft | -0.04% / 103.22 ft | -0.04% / 103.22 ft | -0.04% / 103.22 ft
+KWEIR 3, crest 1.0 ft: -0.03% / 101.82 ft | -0.03% / 101.82 ft | -0.03% / 101.82 ft | -0.03% / 101.82 ft
+KWEIR 3, crest 1.5 ft: 8.47% / 102.09 ft | -0.03% / 102.29 ft | -0.03% / 102.29 ft | -0.03% / 102.29 ft
+KWEIR 3, crest 2.0 ft: 29.21% / 102.30 ft | -0.03% / 102.77 ft | -0.03% / 102.77 ft | -0.03% / 102.77 ft
+KWEIR 3, crest 2.5 ft: 32.18% / 102.91 ft | -0.04% / 103.24 ft | -0.04% / 103.24 ft | -0.04% / 103.24 ft
+KWEIR 5, crest 1.0 ft: 21.13% / 115.00 ft | -0.03% / 103.12 ft | -0.03% / 103.12 ft | -0.03% / 103.12 ft
+KWEIR 5, crest 1.5 ft: 29.63% / 102.92 ft | -0.03% / 103.58 ft | -0.03% / 103.58 ft | -0.03% / 103.58 ft
+KWEIR 5, crest 2.0 ft: 31.77% / 103.44 ft | -0.03% / 104.04 ft | -0.03% / 104.04 ft | -0.03% / 104.04 ft
+KWEIR 5, crest 2.5 ft: 31.42% / 103.98 ft | -0.04% / 104.49 ft | -0.04% / 104.49 ft | -0.04% / 104.49 ft
+crest 2.0, AMEN 50, ISOL 0: 29.34% / 102.29 ft | -0.01% / 102.75 ft
+crest 2.0, AMEN 50, ISOL 1: 29.25% / 102.27 ft | -0.01% / 102.75 ft
+crest 2.0, AMEN 200, ISOL 0: 31.16% / 110.22 ft | 0.07% / 102.75 ft
+crest 2.0, AMEN 200, ISOL 1: 31.13% / 110.17 ft | 0.07% / 102.75 ft
+crest 2.0, AMEN 1000, ISOL 0: 31.61% / 110.05 ft | 0.52% / 102.75 ft
+crest 2.0, AMEN 1000, ISOL 1: 31.28% / 110.09 ft | 0.52% / 102.75 ft
+crest 2.0, 1 s step: 29.39% / 115.00 ft | -0.03% / 102.75 ft
+== T2 as made (flap gate, creek flood): stock, fix, gate patch (finding 15), gate patch + fix, fix with stay
+10 s: 9.16% / 115.00 ft | 4.23% / 113.22 ft | 3.09% / 110.47 ft | -2.21% / 111.34 ft | 2.11% / 111.72 ft
+1 s: 7.43% / 115.00 ft | 4.36% / 115.00 ft | 1.96% / 115.00 ft | -2.00% / 115.00 ft | 2.01% / 115.00 ft
+== made-up test bank, stock vs fix (run clock lines ignored)
+T1 changed: -2251.92% -> -2251.31%
+T1_ctl changed: -0.01% -> -0.02%
+T2 changed: 9.16% -> 4.23%
+T3 identical (-6.19%)
+T3_11 identical (-0.13%)
+T4_ft2 identical (-0.02%)
+T4_ac changed: -487.19% -> -487.19%
+T5_x identical (-1.03%)
+T5_z identical (-0.45%)
+T6 identical (-4.23%)
+== 164 Extran decks from january5_2003_examples, 8 with weirs
+identical 162, changed 2
+EXAM4                                        0.01 ->     0.01   lines 1004/1004
+swmm4_EXAM4                                   0.1 ->      0.1   lines 1012/1012

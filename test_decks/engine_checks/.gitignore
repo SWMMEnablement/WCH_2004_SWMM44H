@@ -34,3 +34,6 @@ weir74/low.dat
 route45/L_*.dat
 earthinfo/*.dat
 earthinfo/*.TXT
+weir74b/runs/
+weir74b/low.dat
+weir74b/gd.sed
