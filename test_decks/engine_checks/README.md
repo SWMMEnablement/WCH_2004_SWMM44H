@@ -49,6 +49,7 @@ Stage 28:
 | `route45/` | `sh route45/run.sh <january5_2003_examples>` | 45 | A trial patch carrying ROUTE's unmet balance into the next step: lift-station decks close to under 0.3%, but TRANS37 goes from 2.5% to -17%; not offered |
 | `earthinfo/` | `sh earthinfo/run.sh ../../WCH_2004` | 75, 76 | The EarthInfo samples printed in RAIN.doc.txt, raw and processed: processed files lose their first day (`fix_first_record.sed`); an hourly gage cannot be added to an existing file (`fix_hourly_check.sed`) |
 | `weir74b/` | `sh weir74b/run.sh [january5_2003_examples]` | 74 | A fix: BOUND adds a weir's dQ/dH to the surcharge denominator only when the weir runs as an orifice; `fix_dqdh.sed` adds 1.5 Q/H for a free weir (ISOL 0, 1). T2 with the creek low: 7.06 to 32.88% lost becomes -0.03 to 0.52% for three weir types, four crests, manhole areas and a 1 s step; 162 of the 164 Extran decks of 2003 are unchanged, the other two move in the fourth figure |
+| `dqdh/` | `sh dqdh/run.sh [january5_2003_examples]` | 74, 77 | The rest of the surcharge denominator, with ISOL 2 as the reference. `fix_dqdh_sub.sed` adds a drowned weir's submergence slope to weir74b's patch: T2 as made goes from 9.16% to -0.31% (ISOL 2: 0.30%). `fix_pump3.sed` adds an IPTYP 3 pump curve's slope: a pump in place of T2's weir loses 4.95-13.78% stock and -0.03 to 0.02% patched. 162 of the 164 Extran decks of 2003 unchanged |
 
 Helpers: `deck.py` (Runoff decks), `extran/xdeck.py` (Extran decks), `tstor/tdeck.py` (Transport decks).
 

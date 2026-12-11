@@ -37,3 +37,7 @@ earthinfo/*.TXT
 weir74b/runs/
 weir74b/low.dat
 weir74b/gd.sed
+dqdh/runs/
+dqdh/low.dat
+dqdh/gd.sed
+dqdh/gds.sed
