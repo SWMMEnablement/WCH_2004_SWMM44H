@@ -1,0 +1,22 @@
+RS2INTER (3 ft pipe, yn 0.8, yc 1.6), 25 depth pairs: as called 25 of 25 at 0.500; with YNH 0.131 to 0.500
+mildsteep IM2=0 build: J1:111.40 J2:109.78 J3:101.79 J4:93.78 J5:85.78 Q101:5.94E+00 Q102:5.93E+00 Q103:5.93E+00 Q104:5.92E+00 
+mildsteep IM2=1 build: J1:111.40 J2:109.78 J3:101.79 J4:93.78 J5:85.78 Q101:5.94E+00 Q102:5.93E+00 Q103:5.93E+00 Q104:5.92E+00 
+mildsteep IM2=1 build_m2ynorm: J1:110.89 J2:109.85 J3:101.79 J4:93.79 J5:85.78 Q101:1.06E+01 Q102:6.38E+00 Q103:6.03E+00 Q104:5.97E+00 
+mildsteep IM2=1 build_m2both: J1:120.00 J2:119.20 J3:101.20 J4:93.23 J5:85.20 Q101:6.00E+00 Q102:3.01E-02 Q103:1.99E-02 Q104:3.09E-03 
+steepmild IM2=0 build: J1:110.59 J2:102.59 J3:94.58 J4:87.20 J5:86.06 Q101:5.98E+00 Q102:5.97E+00 Q103:5.95E+00 Q104:5.87E+00 
+steepmild IM2=1 build: J1:110.59 J2:102.59 J3:94.58 J4:87.20 J5:86.06 Q101:5.98E+00 Q102:5.97E+00 Q103:5.95E+00 Q104:5.87E+00 
+steepmild IM2=1 build_m2ynorm: J1:110.59 J2:102.59 J3:94.58 J4:87.06 J5:86.06 Q101:5.98E+00 Q102:5.97E+00 Q103:5.95E+00 Q104:5.97E+00 
+steepmild IM2=1 build_m2both: J1:120.00 J2:102.00 J3:94.01 J4:86.03 J5:85.21 Q101:3.27E-02 Q102:1.99E-02 Q103:1.30E-02 Q104:5.19E-03 
+drop IM2=0 build: J1:110.59 J2:102.58 J3:94.08 J4:86.70 J5:85.55 Q101:5.99E+00 Q102:5.94E+00 Q103:5.94E+00 Q104:5.86E+00 
+drop IM2=1 build: J1:110.59 J2:102.58 J3:94.08 J4:86.70 J5:85.55 Q101:5.99E+00 Q102:5.94E+00 Q103:5.94E+00 Q104:5.86E+00 
+drop IM2=1 build_m2ynorm: J1:110.59 J2:102.58 J3:94.08 J4:86.56 J5:85.56 Q101:5.99E+00 Q102:5.94E+00 Q103:5.94E+00 Q104:5.95E+00 
+drop IM2=1 build_m2both: J1:110.83 J2:103.51 J3:103.50 J4:85.50 J5:84.70 Q101:5.98E+00 Q102:5.38E+00 Q103:5.90E-03 Q104:1.30E-03 
+steepmild diag (conduit, YNORM used, YC used, YNORM true, YC true):
+  1: calls 301, stale 291 (301 with both zero), M2 used 0 vs true 0; mid call used 0.000/0.000 true 0.204/0.290
+  2: calls 1384, stale 1329 (1384 with both zero), M2 used 0 vs true 0; mid call used 0.000/0.000 true 0.424/0.621
+  3: calls 248, stale 162 (248 with both zero), M2 used 0 vs true 0; mid call used 0.000/0.000 true 0.007/0.013
+  4: calls 2797, stale 2692 (2797 with both zero), M2 used 0 vs true 2728; mid call used 0.000/0.000 true 1.091/0.854
+drop diag (conduit, YNORM used, YC used, YNORM true, YC true):
+  1: calls 1464, stale 1454 (27 with both zero), M2 used 0 vs true 0; mid call used 0.407/0.593 true 0.414/0.606
+  3: calls 251, stale 200 (16 with both zero), M2 used 0 vs true 0; mid call used 0.083/0.106 true 0.004/0.007
+  4: calls 2804, stale 2804 (0 with both zero), M2 used 0 vs true 2738; mid call used 0.582/0.860 true 1.089/0.852

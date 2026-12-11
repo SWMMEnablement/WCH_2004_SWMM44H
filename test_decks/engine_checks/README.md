@@ -37,6 +37,9 @@ Stage 28:
 | `finda/` | `sh finda/run.sh` | (cleared) | FINDA, flow ratio to area, lands on the shape tables of types 1 and 3-9 |
 | `natural/` | `sh natural/run.sh` | (cleared) | A type 16 natural channel of four HEC-2 points routes like the type 13 trapezoid it describes |
 | `transwq/` | `bash transwq/run.sh ../../WCH_2004` | 64-66 | The shipped linked-DO deck: QUALPARM's settling width carries the last call's depth (`fix_qualparm.sed`); per-element lines labeled F6 are rejected and F4 crashes the echo (`fix_f6.sed`); wind units (`fix_wind.sed`) |
+| `m2inter/` | `bash m2inter/run.sh` | 67, 68 | Extran IM2 = 1 (M2/S2 correction) on three pipe networks: output equals IM2 = 0; a logging build shows the normal and critical depths it reads are zeros or another conduit's; RS2INTER returns 0.5 as called. Patches `fix_ynorm.sed` and `fix_s2.sed` are tested, not recommended |
+| `b9/` | `bash b9/run.sh` | 69 | The B9 flow file (ASCII and binary) against Extran's outflow; the first record is dated 0/0/0, or a year early after a leap year (`fix_dates.sed`) |
+| `slop/` | `bash slop/run.sh` | 70 | Transport with a closed loop of elements: the order error is printed, then the run crashes (`fix_reset.sed` stops it) |
 
 Helpers: `deck.py` (Runoff decks), `extran/xdeck.py` (Extran decks), `tstor/tdeck.py` (Transport decks).
 

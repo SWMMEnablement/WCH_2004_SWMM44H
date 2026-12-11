@@ -1,0 +1,8 @@
+51a\
+       IF (IMONTH.EQ.0) THEN\
+       IMONTH = MONTH\
+       INDAY = NDAY\
+       INYEAR = NYEAR\
+       PTIMDAY = TIMDAY - FLWSTEP\
+       ENDIF
+71s/ICHDAY = 366 - ICHDAY/ICHDAY = ICHDAY + 1/
