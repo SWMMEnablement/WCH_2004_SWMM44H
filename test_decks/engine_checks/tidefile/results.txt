@@ -1,0 +1,4 @@
+N6_stock: 2 tide lines read;  Tide dates in ASCII file do not increase at following date and time : 1994 1 2 0.00000000  | against NTIDE 5: no water-surface output (run stopped)
+N6_oneday: 2 tide lines read;  WARNING - End of file reached in tide file.Tide will remain constant for duration of simulation | against NTIDE 5: 576 steps; largest difference 4.840 ft at 31.00 h
+N6_dates: 18 tide lines read;  | against NTIDE 5: 576 steps; largest difference 2.070 ft at 22.42 h
+N6_both: 50 tide lines read;  | against NTIDE 5: 576 steps; largest difference 0.010 ft at 32.50 h

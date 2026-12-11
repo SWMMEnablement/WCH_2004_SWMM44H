@@ -1,0 +1,9 @@
+AB1: Sum of WET WEATHER Inflow........ 1.431E+05 cubic feet
+AG1: Sum of WET WEATHER Inflow........ 6.397E+05 cubic feet
+GA1: Sum of WET WEATHER Inflow........ 1.078E+05 cubic feet
+A: Sum of WET WEATHER Inflow........ 4.776E+04 cubic feet
+G: Sum of WET WEATHER Inflow........ 9.538E+04 cubic feet
+B: Sum of WET WEATHER Inflow........ 9.538E+04 cubic feet
+T_AB1: outflow 143162 ft3, flow in the last step 0.00 cfs
+T_AG1: outflow 637706 ft3, flow in the last step 6.07 cfs
+T_GA1: outflow 107803 ft3, flow in the last step 0.00 cfs

@@ -1,6 +1,6 @@
-# Engine checks for the SWMM 4.4H Lean findings (stages 23 to 26)
+# Engine checks for the SWMM 4.4H Lean findings (stages 23 to 27)
 
-Small made-up decks and scripts behind findings 52 to 61 of *SWMM 4.4H in Lean: running findings*.
+Small made-up decks and scripts behind findings 52 to 63 of *SWMM 4.4H in Lean: running findings*.
 Each folder builds a stock engine and, where there is one, a patched copy, runs both, and writes
 `results.txt`. The `results.txt` files here are from gfortran 13.3 on Linux.
 
@@ -22,11 +22,13 @@ The patches touch only those copies.
 | `tempk/` | `sh tempk/run.sh $SWMM4_HOME/build` | 53 | Temp KTYPE 5 drops EVAP records (GTCOLD.FOR 100, `.NE.` for `.EQ.`): 0 evaporation tables stock, 2 with `fix_ktype5.sed` |
 | `strtps/` | `sh strtps/run.sh` | 55 | S/T in SI with particle sizes divides the viscosity by 929.03 every step (`LTM` is never set): 0% of TSS passes in SI, 40.4% in US and with `fix_vis.sed` |
 | `combine/` | `sh combine/run.sh $SWMM4_HOME/build` | 56 | Combine stamps merged records with the first file's clock; records after it ends are dated 9999999 |
+| `combine/down/` | `sh combine/down/run.sh $SWMM4_HOME/build` | 56 | Transport reading the merged files counts 4.5 times (A then G) and 0.75 times (G then A) the water |
 | `rainuser/` | `sh rainuser/run.sh` | 57 | Rain IFORM 3 with the rainfall first stops on a read error; with `fix_first.sed` it reads, but field positions must skip the rainfall |
 | `sediment/` | `sh sediment/run.sh` | 58 | A silted pipe keeps the circle tables: normal depth over the bed too deep (`normal.py` gives the true section) |
 | `ogates/` | `bash ogates/run.sh` | 59 | A rectangular orifice gate rescales V by a stale area; outputs byte-identical with `fix_ogates.sed` |
 | `dates/` | `sh dates/run.sh $SWMM4_HOME/build` | 60 | JDATE, KDATE, DATED on every day 1890-2110: 1900 and 2100 taken as leap years |
-| `psi/` | `sh psi/run.sh` | 61 | Transport PSI logged on every call for six shapes against geometry; a full modified basket-handle conduit reads a stale DEPTH (NaN in the iteration), fixed by `fix_depth10.sed` |
+| `psi/` | `sh psi/run.sh` | 61 | Transport PSI logged on every call for six shapes against geometry; a full modified basket-handle conduit reads a stale DEPTH (NaN in the iteration), fixed by `fix_depth10.sed`. `bash psi/dpsi.sh` (63): the Newton slope DPSI is 1.95 times the geometry's for round-bottom conduits and 0.8% low for trapezoids; `fix_dpsi.sed` corrects both |
+| `tidefile/` | `sh tidefile/run.sh` | 62 | A tide read from a file (NTIDE 6) has no date (`tjulday` is never set): the run stops at the file's first midnight; `fix_both.sed` (date and a double-precision clock) matches NTIDE 5 to 0.010 ft |
 
 Helpers: `deck.py` (Runoff decks), `extran/xdeck.py` (Extran decks), `tstor/tdeck.py` (Transport decks).
 
