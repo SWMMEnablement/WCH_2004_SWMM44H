@@ -1,0 +1,128 @@
+=== T1: CSO chamber, transverse weir with 2 end contractions (finding 14)
+  continuity %          stock   -2251.92   patched      -0.02
+  alternative check %   stock  -45073.91   patched      -0.09
+  outflow at   10 ft3    stock       1222   patched          0
+  outflow at   11 ft3    stock       1676   patched          0
+  outflow at   12 ft3    stock   23593000   patched          0
+  outflow at   15 ft3    stock     956010   patched     419020
+  outflow at   21 ft3    stock      67443   patched     625740
+  link    110 max cfs     stock       60.0   patched       59.4   -1.0%
+  link    111 max cfs     stock       82.9   patched       84.1   +1.4%
+  link    112 max cfs     stock       24.0   patched       17.4   -27.5%
+  link    113 max cfs     stock       24.0   patched       17.4   -27.5%
+  link    114 max cfs     stock       24.0   patched       17.4   -27.5%
+  link    120 max cfs     stock       41.4   patched       66.7   +61.1%
+  link  90007 max cfs     stock     -632.0   patched       66.7   +110.6%
+  link  90008 max cfs     stock       24.0   patched       17.4   -27.5%
+  link  90009 max cfs     stock       41.4   patched       66.7   +61.1%
+  continuity % with patch endcon alone: -0.02
+  max elevation of the junction next to the device (stock, patched): 116.00 108.36
+=== T1_ctl: the same weir with no end contractions (control)
+  continuity %          stock      -0.01   patched      -0.01
+  alternative check %   stock      -0.10   patched      -0.10
+  outflow at   15 ft3    stock     418020   patched     418020
+  outflow at   21 ft3    stock     626730   patched     626730
+  link    110 max cfs     stock       59.2   patched       59.2   +0.0%
+  link    111 max cfs     stock       83.9   patched       83.9   +0.0%
+  link    112 max cfs     stock       17.3   patched       17.3   +0.0%
+  link    113 max cfs     stock       17.3   patched       17.3   +0.0%
+  link    114 max cfs     stock       17.3   patched       17.3   +0.0%
+  link    120 max cfs     stock       66.6   patched       66.6   +0.0%
+  link  90007 max cfs     stock       66.6   patched       66.6   +0.0%
+  link  90008 max cfs     stock       17.3   patched       17.3   +0.0%
+  link  90009 max cfs     stock       66.6   patched       66.6   +0.0%
+  continuity % with patch endcon alone: -0.01
+  max elevation of the junction next to the device (stock, patched): 108.23 108.23
+=== T2: relief weir with a flap gate, backed up by a creek flood (finding 15)
+  continuity %          stock       9.16   patched       3.09
+  alternative check %   stock     237.48   patched     546.62
+  outflow at   30 ft3    stock     312990   patched          0
+  outflow at   33 ft3    stock     350690   patched     238820
+  outflow at   42 ft3    stock    2303600   patched    2927500
+  link    301 max cfs     stock       37.4   patched       21.0   -43.9%
+  link    302 max cfs     stock       24.9   patched       19.0   -23.7%
+  link    401 max cfs     stock      220.0   patched      244.0   +10.9%
+  link    402 max cfs     stock      179.0   patched      220.0   +22.9%
+  link  90005 max cfs     stock     -151.0   patched      468.0   +409.9%
+  link  90006 max cfs     stock       24.9   patched       19.0   -23.7%
+  link  90007 max cfs     stock      179.0   patched      220.0   +22.9%
+  continuity % with patch gate alone: 3.09
+  max elevation of the junction next to the device (stock, patched): 115.00 110.47
+=== T3: detention pond, 2-point stage-area table (findings 29, 30)
+  continuity %          stock      -6.19   patched      -0.04
+  alternative check %   stock      -0.33   patched      -0.33
+  outflow at   52 ft3    stock     937740   patched     937740
+  link    490 max cfs     stock       79.4   patched       79.4   +0.0%
+  link    510 max cfs     stock       59.4   patched       59.4   +0.0%
+  link  90003 max cfs     stock       23.7   patched       23.7   +0.0%
+  link  90004 max cfs     stock       35.7   patched       35.7   +0.0%
+  link  90005 max cfs     stock       59.4   patched       59.4   +0.0%
+  continuity % with patch vol alone: -0.04
+  max elevation of the junction next to the device (stock, patched): 107.66 107.66
+=== T3_11: the same pond, 11-point table
+  continuity %          stock      -0.13   patched      -0.04
+  alternative check %   stock      -0.33   patched      -0.33
+  outflow at   52 ft3    stock     937740   patched     937740
+  link    490 max cfs     stock       79.4   patched       79.4   +0.0%
+  link    510 max cfs     stock       59.4   patched       59.4   +0.0%
+  link  90003 max cfs     stock       23.7   patched       23.7   +0.0%
+  link  90004 max cfs     stock       35.7   patched       35.7   +0.0%
+  link  90005 max cfs     stock       59.4   patched       59.4   +0.0%
+  continuity % with patch vol alone: -0.04
+  max elevation of the junction next to the device (stock, patched): 107.66 107.66
+=== T4_ft2: pond as a power function, coefficient in ft2 (finding 31)
+  continuity %          stock      -0.02   patched      -0.02
+  alternative check %   stock      -0.28   patched      -0.28
+  outflow at   52 ft3    stock     986800   patched     986800
+  link    490 max cfs     stock       79.8   patched       79.8   +0.0%
+  link    510 max cfs     stock       73.6   patched       73.6   +0.0%
+  link  90003 max cfs     stock       24.0   patched       24.0   +0.0%
+  link  90004 max cfs     stock       49.6   patched       49.6   +0.0%
+  link  90005 max cfs     stock       73.6   patched       73.6   +0.0%
+  max elevation of the junction next to the device (stock, patched): 107.82 107.82
+=== T4_ac: the same pond with the coefficient entered in acres (finding 31)
+  continuity %          stock    -487.19   patched    -487.19
+  alternative check %   stock   -2389.58   patched   -2389.58
+  outflow at   49 ft3    stock     286270   patched     286270
+  outflow at   50 ft3    stock    2294900   patched    2294900
+  outflow at   51 ft3    stock       7135   patched       7135
+  outflow at   52 ft3    stock    3214000   patched    3214000
+  link    490 max cfs     stock      124.0   patched      124.0   +0.0%
+  link    510 max cfs     stock      347.0   patched      347.0   +0.0%
+  link  90003 max cfs     stock       29.7   patched       29.7   +0.0%
+  link  90004 max cfs     stock      346.0   patched      346.0   +0.0%
+  link  90005 max cfs     stock      347.0   patched      347.0   +0.0%
+  max elevation of the junction next to the device (stock, patched): 110.00 110.00
+=== T5_x: lift station, type 1 wet well, ISOL 0 (findings 33, 34)
+  continuity %          stock      -1.03   patched      -0.05
+  alternative check %   stock      -9.02   patched      -0.09
+  outflow at   65 ft3    stock      71668   patched      71375
+  link    600 max cfs     stock       1.99   patched       1.99   +0.0%
+  link    610 max cfs     stock       3.48   patched       3.48   +0.0%
+  link    620 max cfs     stock       4.47   patched       4.47   +0.0%
+  link    640 max cfs     stock       5.18   patched       4.74   -8.5%
+  link  90005 max cfs     stock        5.0   patched        5.0   +0.0%
+  link  90006 max cfs     stock       5.18   patched       4.74   -8.5%
+  continuity % with patch wh alone: -0.61
+  max elevation of the junction next to the device (stock, patched): 106.61 106.61
+=== T5_z: the same lift station under ISOL 2 (finding 32)
+  continuity %          stock      -0.45   patched       0.06
+  alternative check %   stock      -0.27   patched       4.66
+  outflow at   65 ft3    stock      71260   patched      71297
+  link    600 max cfs     stock        2.0   patched        2.0   +0.0%
+  link    610 max cfs     stock       3.49   patched       3.49   +0.0%
+  link    620 max cfs     stock       4.48   patched       4.48   +0.0%
+  link    640 max cfs     stock       4.48   patched       4.54   +1.3%
+  link  90005 max cfs     stock       4.48   patched        5.0   +11.6%
+  link  90006 max cfs     stock       4.48   patched       4.54   +1.3%
+  continuity % with patch wz alone: -0.50
+  max elevation of the junction next to the device (stock, patched): 106.61 106.61
+=== T6: in-line type 2 pump draining a wet well (finding 35)
+  continuity %          stock      -4.23   patched      -4.23
+  alternative check %   stock      -0.65   patched      -0.40
+  outflow at   72 ft3    stock      56285   patched      56285
+  link    690 max cfs     stock       5.19   patched       5.19   +0.0%
+  link    710 max cfs     stock       5.44   patched       5.44   +0.0%
+  link  90003 max cfs     stock        6.0   patched        6.0   +0.0%
+  link  90004 max cfs     stock       5.44   patched       5.44   +0.0%
+  max elevation of the junction next to the device (stock, patched): 104.08 104.08

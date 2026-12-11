@@ -39,6 +39,10 @@ sed -i 's/^ 7000 FORMAT(1X,3001A1)/ 7000 FORMAT(3001A1)/' STRIP.FOR
 # Compaq NARGS(): argument count including the program name
 printf '      INTEGER FUNCTION NARGS()\n      NARGS = IARGC() + 1\n      END\n' > NARGSSHIM.FOR
 
+# INCLUDE names: the sources name some include files in another letter case
+# (DEPTHX.FOR has 'CONTR.inc', the file is CONTR.INC); Windows does not care,
+# Linux does, so link each missing name to the file that differs only in case
+grep -h -i -o "include *'[^']*'" *.FOR *.for | sed "s/.*'\(.*\)'/\1/" | sort -u | while read n; do [ -e "$n" ] && continue; m=$(ls | grep -i -x -F "$(echo "$n" | sed 's/\.$//')" | head -1); [ -n "$m" ] && ln -s "$m" "$n"; done
 FL="-std=legacy -fdec -fallow-argument-mismatch -ffixed-line-length-none -fno-automatic -finit-local-zero -w -O1 -I."
 fail=0
 for f in *.FOR *.for; do
