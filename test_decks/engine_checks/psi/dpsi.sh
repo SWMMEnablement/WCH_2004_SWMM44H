@@ -2,7 +2,7 @@
 : "${SWMM4_HOME:?set SWMM4_HOME to the folder that holds build/, made by build_swmm44h.sh}"
 # Transport DPSI (dPSI/dALPHA, used in ROUTE's Newton step) logged on every call (wrap_dpsi.py) for the
 # six shape decks, against the slope of the geometry; then fix_dpsi.sed for types 12 and 13.
-D=$(cd $(dirname $0); pwd); cd $D; S=${SWMM4_HOME:-/home/claude}; python3 make_decks.py
+D=$(cd $(dirname $0); pwd); cd $D; S=$SWMM4_HOME; python3 make_decks.py
 FL="-std=legacy -fdec -fallow-argument-mismatch -ffixed-line-length-none -fno-automatic -finit-local-zero -w -O1 -I."
 for v in dpsl dpsf; do rm -rf $S/build_$v; cp -r $S/build $S/build_$v; done
 (cd $S/build_dpsl && python3 $D/wrap_dpsi.py DPSI.FOR && gfortran -c $FL DPSI.FOR -o DPSI.o && gfortran -o swmm44h.exe *.o -static)
