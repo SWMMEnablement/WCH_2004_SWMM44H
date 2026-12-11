@@ -1,0 +1,2 @@
+/^      IF(ABS(ERROR)-TOL.LE.0.0.OR.IT-ITMAX+1.GT.0\(\.0\)\{0,1\}) RETURN$/i\
+      WRITE(87,'(F12.2,I5,2E14.5)') TIME,IT,ERROR,TOL
