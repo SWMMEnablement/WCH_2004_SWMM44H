@@ -26,3 +26,7 @@ wqsi/fix_wind_f6.sed
 bridge_pier/dump_fixed.sed
 combine/runs_fix/
 combine/down/fix/
+pscale/out13s.sed
+weirpulse/T2*.dat
+weirpulse/*.sed.tmp
+weirpulse/wlog.sed

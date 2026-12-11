@@ -43,6 +43,8 @@ Stage 28:
 | `wqsi/` | `bash wqsi/run.sh` | 66, 39 | The shipped linked-DO deck converted to SI: every quality sum equals the US run; only the wind Ka differs (0.632 against 2.281 per day) until the wind fix. Finding 39's patch on the same deck: NO3-N continuity -4.739% to -1.947% |
 | `bridge_pier/` | `sh bridge_pier/run.sh` | 71 | Bridges with one pier: the program's own polygon printout shows the last cell losing its last bed point (108 ft2 for 144; 81.33 for 101.33); `fix_lastpt.sed` restores it |
 | `combine/run_fix.sh` | `sh combine/run_fix.sh` | 56 | Finding 56's stamp patch (`fix_stamp.sed`): Transport reads 143,300 and 143,800 ft3 from the merged files against 143,139. Run `combine/run.sh` and `combine/down/run.sh` first |
+| `pscale/` | `sh pscale/run.sh ../../WCH_2004 <january5_2003_examples>` | 72, 73 | Extran's alternative continuity check: FORMAT 7000 prints its percentage ten times too large (`scan.py` checks all 2,250 formats; `fix_scale.sed`); surcharged junctions add their correction to VOL on every iteration (`fix_vol_*.sed`). EXAM41 -352.37% printed, -0.18% patched; 2003 Extran decks compared. The 2003 decks are in SWMMBobSWMM6/1729-SWMM5-Models-2030 |
+| `weirpulse/` | `sh weirpulse/sweep.sh`; `sh weirpulse/run.sh` | 74 | Test deck T2's overflow weir logged call by call: with the creek kept low and no gate, 28.17% of the water is lost when the crest is at the pipe crown; crest, manhole area, ISOL and step swept |
 
 Helpers: `deck.py` (Runoff decks), `extran/xdeck.py` (Extran decks), `tstor/tdeck.py` (Transport decks).
 

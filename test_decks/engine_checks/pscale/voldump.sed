@@ -1,0 +1,7 @@
+106a\
+      DO 7101 JJ = 1,NJ\
+ 7101 WRITE(88,*) JJ,VOL(JJ),Y(JJ),Z(JJ)\
+      CALL VOLUME(VXX,.TRUE.)\
+      DO 7102 JJ = 1,NJ\
+ 7102 WRITE(87,*) JJ,VOL(JJ)\
+      WRITE(87,*) 0,VXX

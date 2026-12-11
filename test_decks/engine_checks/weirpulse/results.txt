@@ -1,0 +1,16 @@
+dt 10 s, gatelog: continuity 3.09%, max weir flow 543.888 cfs, calls over 150 cfs 655, junction 30 max 110.47 ft
+dt 10 s, gatedq: continuity -2.21%, max weir flow 634.598 cfs, calls over 150 cfs 2096, junction 30 max 111.34 ft
+dt 5 s, gatelog: continuity 2.66%, max weir flow 733.864 cfs, calls over 150 cfs 738, junction 30 max 115.00 ft
+dt 5 s, gatedq: continuity -1.39%, max weir flow 745.121 cfs, calls over 150 cfs 833, junction 30 max 115.00 ft
+dt 2 s, gatelog: continuity 1.98%, max weir flow 768.415 cfs, calls over 150 cfs 1615, junction 30 max 115.00 ft
+dt 2 s, gatedq: continuity -2.44%, max weir flow 745.905 cfs, calls over 150 cfs 2240, junction 30 max 115.00 ft
+dt 1 s, gatelog: continuity 1.96%, max weir flow 768.415 cfs, calls over 150 cfs 5136, junction 30 max 115.00 ft
+dt 1 s, gatedq: continuity -2.00%, max weir flow 745.158 cfs, calls over 150 cfs 4899, junction 30 max 115.00 ft
+dt 1 s, calls from 5204 to 5207 s:
+    5204.0  0  101.9200  100.3032  102.0000   -0.0800    1.0000     0.000
+    5204.5  0  109.1185  100.2895  102.0000    6.9055    1.0000   483.424
+    5205.0  0  101.9200  100.3030  102.0000   -0.0800    1.0000     0.000
+    5205.5  0  109.1734  100.2892  102.0000    6.9588    1.0000   489.031
+    5206.0  0  101.9200  100.3028  102.0000   -0.0800    1.0000     0.000
+    5206.5  0  109.2284  100.2888  102.0000    7.0121    1.0000   494.658
+    5207.0  0  101.9200  100.3026  102.0000   -0.0800    1.0000     0.000
