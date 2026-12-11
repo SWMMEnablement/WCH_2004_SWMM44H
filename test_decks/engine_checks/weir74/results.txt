@@ -1,0 +1,19 @@
+== ledger: continuity 28.17%, junction 30 max 102.18 ft
+steps 4319, water unaccounted 112544 ft3
+  junction 30 surcharged, held at the crown          112526 ft3
+  junction 30 free                                      584 ft3
+  junction 30 surcharged                               -565 ft3
+  largest: 7210 s, 153.2 ft3, depth 1.9200 from 1.9200
+  largest: 7200 s, 153.2 ft3, depth 1.9200 from 1.9200
+  largest: 7220 s, 153.2 ft3, depth 1.9200 from 1.9200
+== ledgerdrop: continuity -16.50%, junction 30 max 115.00 ft
+steps 4319, water unaccounted -65936 ft3
+  junction 30 free, above 13 ft                      -68420 ft3
+  junction 30 free                                     2064 ft3
+  junction 30 surcharged                                419 ft3
+  largest: 19700 s, 741.5 ft3, depth 2.1293 from 2.2717
+  largest: 4960 s, 100.8 ft3, depth 14.8360 from 14.6389
+  largest: 4950 s, 100.5 ft3, depth 14.6389 from 14.4431
+crest 1.5 ft: stock 7.06%, trial 3.99%
+crest 2.0 ft: stock 28.17%, trial -16.50%
+crest 2.5 ft: stock 32.88%, trial -18.55%

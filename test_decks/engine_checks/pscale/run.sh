@@ -9,7 +9,7 @@ D=$(cd $(dirname $0); pwd); cd $D
 cat fix_vleft2.sed fix_scale.sed > out13s.sed
 python3 scan.py $W
 sh build_multi.sh altscale OUTPUT.FOR=$D/out13s.sed >/dev/null
-sh build_multi.sh altvol OUTPUT.FOR=$D/out13s.sed YROUTE.FOR=$D/fix_vol_route.sed XROUTE.FOR=$D/fix_vol_route.sed TRANSX.FOR=$D/fix_vol_transx.sed >/dev/null
+sh build_multi.sh altvol OUTPUT.FOR=$D/out13s.sed YROUTE.FOR=$D/fix_vol_route.sed XROUTE.FOR=$D/fix_vol_route.sed ZROUTE.FOR=$D/fix_vol_z.sed TRANSX.FOR=$D/fix_vol_transx.sed >/dev/null
 sh ../build_variant.sh x_vleft2 $D/fix_vleft2.sed OUTPUT.FOR >/dev/null
 R=/tmp/pscale_runs; mkdir -p $R/e41; tr -d '\032' < $S/EXAM41.DAT > $R/e41/EXAM41.DAT
 for b in build build_x_vleft2 build_altscale build_altvol; do (cd $R/e41 && $SWMM4_HOME/$b/swmm44h.exe EXAM41.DAT e.out >/dev/null 2>&1

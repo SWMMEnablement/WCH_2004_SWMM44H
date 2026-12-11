@@ -30,3 +30,7 @@ pscale/out13s.sed
 weirpulse/T2*.dat
 weirpulse/*.sed.tmp
 weirpulse/wlog.sed
+weir74/low.dat
+route45/L_*.dat
+earthinfo/*.dat
+earthinfo/*.TXT

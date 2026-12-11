@@ -1,0 +1,13 @@
+Yaquina Bay: 6 days, daily totals sum 4.50 in; Eugene: 5 days, 2.03 in
+build YB9: 4.50 in, 6 storms | 1 11/ 1/1980 0 17. 0.70 0.04 0.30 Undef 0 0   | 2 11/ 2/1980 21 8. 0.40 0.05 0.10 28. 0 0  
+build EU10: 2.03 in, 3 storms | 1 1/ 3/1970 9 12. 0.17 0.01 0.08 Undef 0 0   | 2 1/ 7/1970 12 1. 0.01 0.01 0.01 87. 0 0  
+build YB11: 3.80 in, 5 storms
+build EU12: 2.03 in, 3 storms
+build_g9 YB9: 4.50 in, 6 storms | 1 11/ 1/1980 0 17. 0.70 0.04 0.30 Undef 0 0   | 2 11/ 2/1980 21 8. 0.40 0.05 0.10 28. 0 0  
+build_g9 EU10: 2.03 in, 3 storms | 1 1/ 3/1970 9 12. 0.17 0.01 0.08 Undef 0 0   | 2 1/ 7/1970 12 1. 0.01 0.01 0.01 87. 0 0  
+build_g9 YB11: 4.50 in, 6 storms
+build_g9 EU12: 2.03 in, 3 storms
+build YB9, second gage added to the file: 4.50 in, stations 2
+build EU10, second gage added to the file:  in, stations 2  ===> ERROR. Time interval for new data, 3600.0
+build_rh YB9, second gage added to the file: 4.50 in, stations 2
+build_rh EU10, second gage added to the file: 2.03 in, stations 2
