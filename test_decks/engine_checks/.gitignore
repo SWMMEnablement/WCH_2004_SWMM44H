@@ -21,3 +21,8 @@ slop/*.con
 m2inter/m2inter.f
 m2inter/drv
 m2inter/rs2inter.txt
+wqsi/*.dat
+wqsi/fix_wind_f6.sed
+bridge_pier/dump_fixed.sed
+combine/runs_fix/
+combine/down/fix/

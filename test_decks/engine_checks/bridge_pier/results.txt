@@ -1,0 +1,12 @@
+BR_pier cells, brpoly:  cell 1: (0.00,110.00) (0.00,102.00) (9.00,102.00) (9.00,110.00) (0.00,110.00) cell 2: (11.00,102.00) (20.00,110.00) (11.00,110.00) (11.00,102.00)
+BR_pier cells, brlp:  cell 1: (0.00,110.00) (0.00,102.00) (9.00,102.00) (9.00,110.00) (0.00,110.00) cell 2: (11.00,102.00) (20.00,102.00) (20.00,110.00) (11.00,110.00) (11.00,102.00)
+BR_pier build: full area 108.00 ft2 | J1 max 125.00 ft | continuity -1.37%
+BR_pier build_brdx: full area 108.00 ft2 | J1 max 105.44 ft | continuity -0.39%
+BR_pier build_brboth: full area 144.00 ft2 | J1 max 104.40 ft | continuity -0.45%
+BR_trap_pier cells, brpoly:  cell 1: (1.33,110.00) (4.00,102.00) (9.00,102.00) (9.00,110.00) (1.33,110.00) cell 2: (11.00,102.00) (18.67,110.00) (11.00,110.00) (11.00,102.00)
+BR_trap_pier cells, brlp:  cell 1: (1.33,110.00) (4.00,102.00) (9.00,102.00) (9.00,110.00) (1.33,110.00) cell 2: (11.00,102.00) (16.00,102.00) (18.67,110.00) (11.00,110.00) (11.00,102.00)
+BR_trap_pier build: full area 81.33 ft2 | J1 max 125.00 ft | continuity -1.97%
+BR_trap_pier build_brdx: full area 81.33 ft2 | J1 max 106.63 ft | continuity -0.36%
+BR_trap_pier build_brboth: full area 101.33 ft2 | J1 max 105.45 ft | continuity -0.39%
+guide bridge 50009 build: 294.00 ft2
+guide bridge 50009 build_brboth: 294.00 ft2

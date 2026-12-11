@@ -1,0 +1,4 @@
+patched: A+G 143139; AG1 140402, 0 records at 9999999, 0 stamps not increasing; GA1 137098, 0 stamps not increasing
+Transport reading patched AB1: Sum of WET WEATHER Inflow........ 1.431E+05 cubic feet
+Transport reading patched AG1: Sum of WET WEATHER Inflow........ 1.433E+05 cubic feet
+Transport reading patched GA1: Sum of WET WEATHER Inflow........ 1.438E+05 cubic feet

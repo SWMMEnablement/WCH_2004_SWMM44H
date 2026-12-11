@@ -40,6 +40,9 @@ Stage 28:
 | `m2inter/` | `bash m2inter/run.sh` | 67, 68 | Extran IM2 = 1 (M2/S2 correction) on three pipe networks: output equals IM2 = 0; a logging build shows the normal and critical depths it reads are zeros or another conduit's; RS2INTER returns 0.5 as called. Patches `fix_ynorm.sed` and `fix_s2.sed` are tested, not recommended |
 | `b9/` | `bash b9/run.sh` | 69 | The B9 flow file (ASCII and binary) against Extran's outflow; the first record is dated 0/0/0, or a year early after a leap year (`fix_dates.sed`) |
 | `slop/` | `bash slop/run.sh` | 70 | Transport with a closed loop of elements: the order error is printed, then the run crashes (`fix_reset.sed` stops it) |
+| `wqsi/` | `bash wqsi/run.sh` | 66, 39 | The shipped linked-DO deck converted to SI: every quality sum equals the US run; only the wind Ka differs (0.632 against 2.281 per day) until the wind fix. Finding 39's patch on the same deck: NO3-N continuity -4.739% to -1.947% |
+| `bridge_pier/` | `sh bridge_pier/run.sh` | 71 | Bridges with one pier: the program's own polygon printout shows the last cell losing its last bed point (108 ft2 for 144; 81.33 for 101.33); `fix_lastpt.sed` restores it |
+| `combine/run_fix.sh` | `sh combine/run_fix.sh` | 56 | Finding 56's stamp patch (`fix_stamp.sed`): Transport reads 143,300 and 143,800 ft3 from the merged files against 143,139. Run `combine/run.sh` and `combine/down/run.sh` first |
 
 Helpers: `deck.py` (Runoff decks), `extran/xdeck.py` (Extran decks), `tstor/tdeck.py` (Transport decks).
 
