@@ -1,0 +1,7 @@
+total rain in the data: 2.20 in
+build U_last:  Total precipitation 2.20 inches | first storm:  1 5/ 1/1990 10 5. 1.20 0.24 0.50 Undef 0 0 
+build U_first_doc:  ERROR DURING READ OF UNIT 8 | first storm: 
+build U_first_less1:  ERROR DURING READ OF UNIT 8 | first storm: 
+build_g3 U_last:  Total precipitation 2.20 inches | first storm:  1 5/ 1/1990 10 5. 1.20 0.24 0.50 Undef 0 0 
+build_g3 U_first_doc:  Total precipitation 2.20 inches | first storm:  1 1/10/1905 0 1. 0.10 0.10 0.10 Undef 0 0 
+build_g3 U_first_less1:  Total precipitation 2.20 inches | first storm:  1 5/ 1/1990 10 5. 1.20 0.24 0.50 Undef 0 0 

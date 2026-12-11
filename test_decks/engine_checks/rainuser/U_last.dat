@@ -1,0 +1,11 @@
+SW    1      8       9
+MM   7       1         2          3        10         11        12       13
+@             8                       'LAST.DAT'
+@             9                       'U_last.INT'
+$RAIN
+A1  ' user format U_last'
+A1  ' group 5 test'
+B0   1       1      0
+B1   3      1    1      0       0     1   1  12  50     0  0.4  1111
+B2  60.0    0     0   '(I5,I5,4I3,F6.2)'  1.0  1  2  3  4  5  6  7
+$ENDPROGRAM

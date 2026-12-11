@@ -1,0 +1,15 @@
+*.out
+*.INT
+*.int
+*.psi
+*.vs
+runs/
+o.txt
+t.txt
+out.txt
+fort.*
+fixinstr.sed
+base.dat
+S2S.dat
+__pycache__/
+scrat*.sav

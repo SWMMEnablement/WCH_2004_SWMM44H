@@ -1,0 +1,14 @@
+S_2_0 (Q cfs, sediment ft): junction 1 0.52 ft deep
+S_2_2 (Q cfs, sediment ft): junction 1 2.33 ft deep
+S_5_0 (Q cfs, sediment ft): junction 1 0.82 ft deep
+S_5_2 (Q cfs, sediment ft): junction 1 2.58 ft deep
+S_10_0 (Q cfs, sediment ft): junction 1 1.19 ft deep
+S_10_2 (Q cfs, sediment ft): junction 1 2.93 ft deep
+remaining section: AFULL 6.283 ft2 (true 6.283), RFULL 0.611 ft
+depth 0.25 ft above bed: area true 0.997, coded 0.453 (-55%); width true 3.97
+depth 0.50 ft above bed: area true 1.979, coded 1.228 (-38%); width true 3.87
+depth 1.00 ft above bed: area true 3.826, coded 3.142 (-18%); width true 3.46
+depth 1.50 ft above bed: area true 5.377, coded 5.055 (-6%); width true 2.65
+Q 2 cfs: normal depth above bed, true section 0.26 ft, coded section 0.40 ft
+Q 5 cfs: normal depth above bed, true section 0.47 ft, coded section 0.63 ft
+Q 10 cfs: normal depth above bed, true section 0.76 ft, coded section 0.92 ft

@@ -1,0 +1,6 @@
+SW  1  8  0
+MM  1  1
+@   8  'F.INT'
+$COMBIN
+A1  5
+$ENDPROGRAM

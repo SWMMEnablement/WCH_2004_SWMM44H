@@ -1,0 +1,6 @@
+KTYPE 1 build: evaporation tables 2, wind tables 0, interface file 10260 bytes
+KTYPE 1 build_k5: evaporation tables 2, wind tables 0, interface file 10260 bytes
+KTYPE 5 build: evaporation tables 0, wind tables 2, interface file 11996 bytes
+KTYPE 5 build_k5: evaporation tables 2, wind tables 2, interface file 11128 bytes
+KTYPE 6 build: evaporation tables 2, wind tables 2, interface file 12864 bytes
+KTYPE 6 build_k5: evaporation tables 2, wind tables 2, interface file 12864 bytes

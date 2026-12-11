@@ -1,0 +1,4 @@
+base build: BOD5 15d decay , 18 to inlets 2.646E+02, 33 summation error 2.265%
+base build_shq: BOD5 15d decay , 18 to inlets 2.646E+02, 33 summation error 2.265%
+S2S build: BOD5 15d decay 2.655E+02, 18 to inlets 3.304E+02, 33 summation error 21.007%
+S2S build_shq: BOD5 15d decay 1.426E+02, 18 to inlets 3.223E+02, 33 summation error 2.384%

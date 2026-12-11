@@ -1,0 +1,35 @@
+# Engine checks for the SWMM 4.4H Lean findings (stages 23 to 26)
+
+Small made-up decks and scripts behind findings 52 to 61 of *SWMM 4.4H in Lean: running findings*.
+Each folder builds a stock engine and, where there is one, a patched copy, runs both, and writes
+`results.txt`. The `results.txt` files here are from gfortran 13.3 on Linux.
+
+## Setup
+
+```sh
+sh build_swmm44h.sh WCH_2004 $HOME/swmm4/build      # from the repo root; leaves the .o files there
+export SWMM4_HOME=$HOME/swmm4                         # the folder that holds build/
+```
+
+`build_variant.sh` copies `build/` to `build_<name>/`, applies one sed patch to one file, and relinks.
+The patches touch only those copies.
+
+## Folders
+
+| Folder | Run | Finding | What it shows |
+|---|---|---|---|
+| `shedqual/` | `sh shedqual/run.sh $SWMM4_HOME/build ../../WCH_2004` | 52 | SHEDQUAL solves subcatchment-to-subcatchment quality without decay and books decay anyway: BOD5 inlet load summation error 21.007% stock, 2.384% with `fix_shedqual.sed` |
+| `tempk/` | `sh tempk/run.sh $SWMM4_HOME/build` | 53 | Temp KTYPE 5 drops EVAP records (GTCOLD.FOR 100, `.NE.` for `.EQ.`): 0 evaporation tables stock, 2 with `fix_ktype5.sed` |
+| `strtps/` | `sh strtps/run.sh` | 55 | S/T in SI with particle sizes divides the viscosity by 929.03 every step (`LTM` is never set): 0% of TSS passes in SI, 40.4% in US and with `fix_vis.sed` |
+| `combine/` | `sh combine/run.sh $SWMM4_HOME/build` | 56 | Combine stamps merged records with the first file's clock; records after it ends are dated 9999999 |
+| `rainuser/` | `sh rainuser/run.sh` | 57 | Rain IFORM 3 with the rainfall first stops on a read error; with `fix_first.sed` it reads, but field positions must skip the rainfall |
+| `sediment/` | `sh sediment/run.sh` | 58 | A silted pipe keeps the circle tables: normal depth over the bed too deep (`normal.py` gives the true section) |
+| `ogates/` | `bash ogates/run.sh` | 59 | A rectangular orifice gate rescales V by a stale area; outputs byte-identical with `fix_ogates.sed` |
+| `dates/` | `sh dates/run.sh $SWMM4_HOME/build` | 60 | JDATE, KDATE, DATED on every day 1890-2110: 1900 and 2100 taken as leap years |
+| `psi/` | `sh psi/run.sh` | 61 | Transport PSI logged on every call for six shapes against geometry; a full modified basket-handle conduit reads a stale DEPTH (NaN in the iteration), fixed by `fix_depth10.sed` |
+
+Helpers: `deck.py` (Runoff decks), `extran/xdeck.py` (Extran decks), `tstor/tdeck.py` (Transport decks).
+
+AI use: the decks, scripts and patches were written by Claude (Anthropic) working with Bob Dickinson,
+and every number in the results files comes from running the compiled engine. Bob is responsible for
+what is published.
