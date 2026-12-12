@@ -1,0 +1,14 @@
+SW  2  8  9  9  0
+MM  1  1
+@   8  'A.INT'
+@   1  'F.INT'
+@   9  'AF1.INT'
+$COMBIN
+A1   1
+B1 ' AF1'
+B1 ' made-up Combine test'
+B2     5       0
+C1     0      0
+$COMBIN
+A1  5
+$ENDPROGRAM

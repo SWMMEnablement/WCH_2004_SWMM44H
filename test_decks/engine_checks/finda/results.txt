@@ -1,0 +1,8 @@
+type 1: 544 calls; table curve missed by at most 0.000000 (relative) for 0.015 <= PS <= table peak; 0 calls above the peak (area = full)
+type 3: 602 calls; table curve missed by at most 0.000000 (relative) for 0.015 <= PS <= table peak; 0 calls above the peak (area = full)
+type 4: 621 calls; table curve missed by at most 0.000000 (relative) for 0.015 <= PS <= table peak; 0 calls above the peak (area = full)
+type 5: 467 calls; table curve missed by at most 0.000000 (relative) for 0.015 <= PS <= table peak; 0 calls above the peak (area = full)
+type 6: 513 calls; table curve missed by at most 0.000000 (relative) for 0.015 <= PS <= table peak; 1 calls above the peak (area = full)
+type 7: 621 calls; table curve missed by at most 0.000000 (relative) for 0.015 <= PS <= table peak; 0 calls above the peak (area = full)
+type 8: 690 calls; table curve missed by at most 0.000000 (relative) for 0.015 <= PS <= table peak; 1 calls above the peak (area = full)
+type 9: 830 calls; table curve missed by at most 0.000000 (relative) for 0.015 <= PS <= table peak; 1 calls above the peak (area = full)

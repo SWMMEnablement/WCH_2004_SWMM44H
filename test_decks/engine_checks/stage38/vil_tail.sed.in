@@ -1,0 +1,9 @@
+/^      GOTO 500$/i\
+        IF(RATIO.GT.RVIL) THEN\
+          EN = 1.5\
+          IF((KW.EQ.3.OR.KW.EQ.4).AND.DIR.GT.0.0) EN = 1.66667\
+          IF(KW.EQ.5.OR.KW.EQ.6) EN = 2.5\
+          CV0 = (1.0-RVIL**EN)**0.385\
+          CVR = (1.0-AMIN1(RATIO,1.0)**EN)**0.385\
+          IF(CVR.GT.0.0) QWEIR = QWEIR/CVR*CV0*(1.0-RATIO)/(1.0-RVIL)\
+          ENDIF

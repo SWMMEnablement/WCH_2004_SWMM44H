@@ -1,0 +1,29 @@
+A.INT records 577 dates [1989365, 1990001, 1990002]  last (1990002, 0.0, 300.0)
+  volume sum(DELT*Q) 4.776e+04
+B.INT records 193 dates [1989365, 1990001, 1990002]  last (1990002, 0.0, 900.0)
+  volume sum(DELT*Q) 9.538e+04
+E.INT records 193 dates [1989365, 1990001, 1990002]  last (1990002, 21600.0, 900.0)
+  volume sum(DELT*Q) 9.538e+04
+F.INT records 289 dates [1989365, 1990001, 1990002]  last (1990002, 21600.0, 600.0)
+  volume sum(DELT*Q) 9.527e+04
+G.INT records 193 dates [1990001, 1990002, 1990003]  last (1990003, 0.0, 900.0)
+  volume sum(DELT*Q) 9.538e+04
+AB1.INT records 576 dates [1989365, 1990001]  last (1990001, 86400.0, 300.0)
+  volume sum(DELT*Q) 1.431e+05
+AB0.INT records 576 dates [1989365, 1990001]  last (1990001, 86400.0, 300.0)
+  volume sum(DELT*Q) 1.431e+05
+AE1.INT records 600 dates [1989365, 1990001]  last (1990001, 86400.0, 300.0)
+  volume sum(DELT*Q) 1.431e+05
+EA1.INT records 600 dates [1989365, 1990001]  last (1990001, 86400.0, 300.0)
+  volume sum(DELT*Q) 1.431e+05
+AF1.INT records 612 dates [1989365, 1990001]  last (1990001, 86400.0, 300.0)
+  volume sum(DELT*Q) 1.43e+05
+FA1.INT records 612 dates [1989365, 1990001]  last (1990001, 86400.0, 300.0)
+  volume sum(DELT*Q) 1.43e+05
+AG1.INT records 672 dates [1989365, 1990001, 9999999]  last (9999999, 0.0, 900.0)
+  volume sum(DELT*Q) 1.404e+05
+GA1.INT records 671 dates [1990001, 1990002]  last (1990002, 86400.0, 900.0)
+  volume sum(DELT*Q) 1.371e+05
+A+G 143139; AG1 140402 (-1.9%), of it in records dated 9999999 26321; GA1 137098 (-4.2%)
+GA1: 288 records stamped 1990001 00:00 carry 35062 ft3, peak 4.01 cfs; A before 1 Jan 34146 ft3, peak 4.01
+GA1 stamps used 3 times: 96

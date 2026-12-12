@@ -1,0 +1,9 @@
+T2   type  2:  795 calls, DPSI / geometry slope - 1: median +0.0000, largest +0.0000
+T10  type 10:  995 calls, DPSI / geometry slope - 1: median +0.0000, largest +0.0564
+T11  type 11:  817 calls, DPSI / geometry slope - 1: median +0.0000, largest +0.0000
+T12  type 12: 1106 calls, DPSI / geometry slope - 1: median +0.9519, largest +1.2277
+T12f type 12:  766 calls, DPSI / geometry slope - 1: median +0.0000, largest +0.0778
+T13  type 13: 1495 calls, DPSI / geometry slope - 1: median -0.0079, largest -0.0189
+T13f type 13: 1445 calls, DPSI / geometry slope - 1: median +0.0000, largest +0.0000
+T12 output lines that change with fix_dpsi: < REMAINING VOLUME IN CONDUITS..... 3.420E+01 cubic feet 0.0001 inches > REMAINING VOLUME IN CONDUITS..... 3.297E+01 cubic feet 0.0001 inches < 10 819 4 0.0066 85.649 2.00E-03 2.42E-03 2.00E-03 2.02E-03 2.02E+06 > 10 820 4 0.0066 85.649 2.00E-03 2.42E-03 2.00E-03 2.02E-03 2.02E+06 
+T13 output lines that change with fix_dpsi: < REMAINING VOLUME IN CONDUITS..... 6.896E+01 cubic feet 0.0002 inches > REMAINING VOLUME IN CONDUITS..... 6.909E+01 cubic feet 0.0002 inches < 10 825 4 0.0049 199.488 2.00E-03 2.35E-03 2.00E-03 2.01E-03 2.88E+06 > 10 825 4 0.0049 199.483 2.00E-03 2.35E-03 2.00E-03 2.01E-03 2.88E+06 < MAXIMUM FLOW.................... 200.000 199.488 > MAXIMUM FLOW.................... 200.000 199.483 

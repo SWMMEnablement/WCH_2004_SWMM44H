@@ -1,0 +1,10 @@
+US build: conduit 100 at start: flow 100.000, depth 2.271, SAT DO 9.092, flow Ka 19.247, wind Ka 2.281
+SI build: conduit 100 at start: flow 2.832, depth 0.692, SAT DO 9.092, flow Ka 19.247, wind Ka 0.632
+  quality sums US: 1.134E+03 6.778E+02 4.605E+02 err 1.090 | 1.464E+02 7.953E+01 3.743E+02 err 0.479 | 0.000E+00 0.000E+00 8.384E+01 err -4.739 | 1.486E+03 7.510E+02 err 0.116 | 0.000E+00 0.000E+00 1.019E+04 err -0.000 | 
+  quality sums SI: 1.134E+03 6.778E+02 4.605E+02 err 1.090 | 1.464E+02 7.952E+01 3.743E+02 err 0.479 | 0.000E+00 0.000E+00 8.384E+01 err -4.739 | 1.486E+03 7.510E+02 err 0.116 | 0.000E+00 0.000E+00 1.019E+04 err -0.000 | 
+US build_f6w: conduit 100 at start: flow 100.000, depth 2.271, SAT DO 9.092, flow Ka 19.247, wind Ka 2.281
+SI build_f6w: conduit 100 at start: flow 2.832, depth 0.692, SAT DO 9.092, flow Ka 19.247, wind Ka 2.281
+  quality sums US: 1.134E+03 6.778E+02 4.605E+02 err 1.090 | 1.464E+02 7.953E+01 3.743E+02 err 0.479 | 0.000E+00 0.000E+00 8.384E+01 err -4.739 | 1.486E+03 7.510E+02 err 0.116 | 0.000E+00 0.000E+00 1.019E+04 err -0.000 | 
+  quality sums SI: 1.134E+03 6.778E+02 4.605E+02 err 1.090 | 1.464E+02 7.952E+01 3.743E+02 err 0.479 | 0.000E+00 0.000E+00 8.384E+01 err -4.739 | 1.486E+03 7.510E+02 err 0.116 | 0.000E+00 0.000E+00 1.019E+04 err -0.000 | 
+US build: quality continuity CBOD NBOD NO3-N DO POL5: 1.090 0.479 -4.739 0.116 -0.000 
+US build_qs39: quality continuity CBOD NBOD NO3-N DO POL5: 1.090 0.479 -1.947 0.116 -0.000 

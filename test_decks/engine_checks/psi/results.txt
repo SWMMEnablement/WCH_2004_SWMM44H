@@ -1,0 +1,15 @@
+type  2: 2034 calls, alpha 0.0006-1.0000; max |PSI - true| 0.25146 at alpha 1.0000 (full: open-water and closed perimeters differ; see below 0.95)
+type 10: 4230 calls, alpha 0.0002-1.0000; max |PSI - true| 0.47567 at alpha 1.0000 (full: open-water and closed perimeters differ; see below 0.95)
+type 11: 3282 calls, alpha 0.0000-1.0000; max |PSI - true| 0.24069 at alpha 1.0000 (full: open-water and closed perimeters differ; see below 0.95)
+type 12: 3174 calls, alpha 0.0001-1.0000; max |PSI - true| 0.24276 at alpha 1.0000 (full: open-water and closed perimeters differ; see below 0.95)
+type 13: 3170 calls, alpha 0.0000-0.9500; max |PSI - true| 0.00000 at alpha 0.8884 (engine 0.85274, geometry 0.85274); median 0.000000
+type  2 below alpha 0.95: max |PSI - geometry| 0.00000
+type 10 below alpha 0.95: max |PSI - geometry| 0.00298
+type 11 below alpha 0.95: max |PSI - geometry| 0.00000
+type 12 below alpha 0.95: max |PSI - geometry| 0.00064
+type 13 below alpha 0.95: max |PSI - geometry| 0.00000
+type 10 NaN PSI calls: stock 21, fix_depth10 0
+type 10 PSI at alpha = 1 (stock):
+      1   10  1.00000000E+00  1.00269175E+00
+      1   10  1.00000000E+00  1.47567523E+00
+type 10 continuity: stock  Percent flow continuity error.... 0.004 = (B-A)/B * 100, patched  Percent flow continuity error.... 0.005 = (B-A)/B * 100

@@ -1,0 +1,21 @@
+inflow: junction 30 356,400 ft3, junction 40 43,200 ft3; pipe 301 crown 2.0 ft above junction 30's invert
+crest 1.0 ft: continuity -0.03%, junction 30 max 101.80 ft, outfalls 33 / 42 1.9102E+05 / 2.0340E+05 ft3, largest weir flow 19.197 cfs
+crest 1.5 ft: continuity 7.06%, junction 30 max 102.09 ft, outfalls 33 / 42 2.2151E+05 / 1.4459E+05 ft3, largest weir flow 45.242 cfs
+crest 1.9 ft: continuity 25.14%, junction 30 max 102.15 ft, outfalls 33 / 42 2.2639E+05 / 6.7445E+04 ft3, largest weir flow 271.129 cfs
+crest 2.0 ft: continuity 28.17%, junction 30 max 102.18 ft, outfalls 33 / 42 2.2670E+05 / 5.5046E+04 ft3, largest weir flow 364.408 cfs
+crest 2.5 ft: continuity 32.88%, junction 30 max 110.18 ft, outfalls 33 / 42 2.2393E+05 / 3.8967E+04 ft3, largest weir flow 558.103 cfs
+crest 2.0 ft, AMEN 50 ft2, ISOL 0: continuity 29.34%, junction 30 max 102.29 ft, outfalls 33 / 42 2.2649E+05 / 5.0571E+04 ft3, largest weir flow 302.753 cfs
+crest 2.0 ft, AMEN 50 ft2, ISOL 1: continuity 29.25%, junction 30 max 102.27 ft, outfalls 33 / 42 2.2657E+05 / 5.0830E+04 ft3, largest weir flow 296.484 cfs
+crest 2.0 ft, AMEN 200 ft2, ISOL 0: continuity 31.16%, junction 30 max 110.22 ft, outfalls 33 / 42 2.2381E+05 / 4.5969E+04 ft3, largest weir flow 611.083 cfs
+crest 2.0 ft, AMEN 200 ft2, ISOL 1: continuity 31.13%, junction 30 max 110.17 ft, outfalls 33 / 42 2.2353E+05 / 4.6391E+04 ft3, largest weir flow 609.231 cfs
+crest 2.0 ft, AMEN 1000 ft2, ISOL 0: continuity 31.61%, junction 30 max 110.05 ft, outfalls 33 / 42 2.1986E+05 / 4.8107E+04 ft3, largest weir flow 604.577 cfs
+crest 2.0 ft, AMEN 1000 ft2, ISOL 1: continuity 31.28%, junction 30 max 110.09 ft, outfalls 33 / 42 2.2123E+05 / 4.8085E+04 ft3, largest weir flow 606.197 cfs
+crest 2.0 ft, 1 s step: continuity 29.39%, junction 30 max 115.00 ft, outfalls 33 / 42 2.0493E+05 / 6.4998E+04 ft3, largest weir flow 768.415 cfs
+crest 2.0 ft, 10 s step, weir calls at 7200-7210 s (time, IT, Y1, Y2, crest, head, dir, flow):
+    7200.0  0  102.3655   99.6084  102.0000    0.3655    1.0000     5.887
+    7200.0  1  107.7110   99.6084  102.0000    5.7110    1.0000   363.579
+    7200.0  2  101.9200   99.6084  102.0000   -0.0800    1.0000     0.000
+    7205.0  0  101.9200   99.6114  102.0000   -0.0800    1.0000     0.000
+    7210.0  0  102.3660   99.6104  102.0000    0.3660    1.0000     5.899
+    7210.0  1  107.7197   99.6104  102.0000    5.7197    1.0000   364.408
+    7210.0  2  101.9200   99.6104  102.0000   -0.0800    1.0000     0.000

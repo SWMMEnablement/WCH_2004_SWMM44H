@@ -1,0 +1,33 @@
+== solvers in the 164 decks (ISOL of each Extran block)
+      1 -
+      2 0
+      2 0,1,2
+    152 1
+      6 2
+      1 2,1,0
+== main continuity, as written against ITMAX 300 and SURTOL / 10
+own ISOL: 139 decks; moved more than 1 point 34; worse 20; better 12; worst: EXAM25A -3229.64->-5634.99; STEEP_drop_example_1 -702.66->-1362.37; STEEP_drop_example_4 -260.26->-640.32; mswmm_surcharge_example1_1 -31.76->-255.73
+ISOL 0 everywhere: 134 decks; moved more than 1 point 20; worse 7; better 13; worst: swmm4_EXAM61 -10.65->-39.42; EXAM61 -46.43->-58.39; HIGH_BC_CRITICAL_UPSTREAM_DOWNSTREAM_EXAMPLE 0.24->-7.22; CRITICAL_DOWNSTREAM_EXAMPLE -1.38->-5.75
+decks with a conduit over 1 minute above the Courant step: 63; moved more than 1 point when tightened: 30
+decks with a conduit never above it for 1 minute: 101; moved more than 1 point when tightened: 4
+== four decks that move: surcharge steps, steps ending unconverged, iterations (own ISOL)
+mswmm_surcharge_example1_1 as written: -31.76%, steps 1800, steps with surcharge 1224, ended unconverged 6, iterations 2662; with |SUMQS| test -16.58%
+mswmm_surcharge_example1_1 tightened: -255.73%, steps 1800, steps with surcharge 1172, ended unconverged 29, iterations 16440; with |SUMQS| test -47.16%
+STEEP_adverse_example_1 as written: -0.14%, steps 200, steps with surcharge 185, ended unconverged 6, iterations 502; with |SUMQS| test -30.49%
+STEEP_adverse_example_1 tightened: -22.25%, steps 200, steps with surcharge 185, ended unconverged 0, iterations 1584; with |SUMQS| test -29.10%
+CRITICAL_UPSTREAM_DOWNSTREAM_EXAMPLE as written: -15.70%, steps 300, steps with surcharge 281, ended unconverged 8, iterations 797; with |SUMQS| test -8.53%
+CRITICAL_UPSTREAM_DOWNSTREAM_EXAMPLE tightened: -70.33%, steps 300, steps with surcharge 281, ended unconverged 3, iterations 3172; with |SUMQS| test -60.10%
+EXAM25A as written: -3229.64%, steps 180, steps with surcharge 176, ended unconverged 81, iterations 1318; with |SUMQS| test -3167.23%
+EXAM25A tightened: -5634.99%, steps 180, steps with surcharge 177, ended unconverged 63, iterations 28620; with |SUMQS| test -3837.65%
+== STEEP_adverse_example_1: main continuity by ISOL, ITMAX and SURTOL (the deck has 0.25)
+ISOL 0 ITMAX 30: SURTOL 0.25 8.68% | SURTOL 0.05 4.99% | SURTOL 0.025 4.61% | SURTOL 0.005 4.22% |
+ISOL 0 ITMAX 300: SURTOL 0.25 8.49% | SURTOL 0.05 4.66% | SURTOL 0.025 4.13% | SURTOL 0.005 3.61% |
+ISOL 1 ITMAX 30: SURTOL 0.25 -0.14% | SURTOL 0.05 5.04% | SURTOL 0.025 -27.04% | SURTOL 0.005 3.23% |
+ISOL 1 ITMAX 300: SURTOL 0.25 -0.13% | SURTOL 0.05 -2.75% | SURTOL 0.025 -22.25% | SURTOL 0.005 3.51% |
+ISOL 2 ITMAX 30: SURTOL 0.25 8.06% | SURTOL 0.05 6.36% | SURTOL 0.025 6.01% | SURTOL 0.005 5.54% |
+ISOL 2 ITMAX 300: SURTOL 0.25 8.06% | SURTOL 0.05 6.36% | SURTOL 0.025 6.01% | SURTOL 0.005 5.54% |
+== T2 as made (ISOL 0): steps ending unconverged, stock and with fix_dqdh_sub, both submergence options
+ISUBEQ 0, itlog: 9.16%; steps 4320, steps with surcharge 2011, ended unconverged 32, iterations 9149
+ISUBEQ 0, itds: -0.31%; steps 4320, steps with surcharge 2491, ended unconverged 2, iterations 5154
+ISUBEQ 1, itlog: 6.17%; steps 4320, steps with surcharge 1992, ended unconverged 114, iterations 12690
+ISUBEQ 1, itds: 1.29%; steps 4320, steps with surcharge 2489, ended unconverged 837, iterations 36338

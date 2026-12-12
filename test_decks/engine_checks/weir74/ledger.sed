@@ -1,0 +1,8 @@
+900a\
+      CALL VOLUME(VXX,.FALSE.)\
+      QI9 = 0.0\
+      QO9 = 0.0\
+      DO 9061 JJ = 1,NJ\
+      QI9 = QI9 + QQI(JJ)\
+ 9061 QO9 = QO9 + QOU(JJ)\
+      WRITE(85,'(F10.1,3E16.8,2F10.4,1X,A1,I3)') TIME,VXX,QI9,QO9,Y(1),YO(1),JCHECK(1),IT

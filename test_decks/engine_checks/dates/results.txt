@@ -1,0 +1,2 @@
+{'29 Feb accepted in a non-leap year': 2, 'JDATE day of year wrong': 612}
+years affected: [1900, 2100]

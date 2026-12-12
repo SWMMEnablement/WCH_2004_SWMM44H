@@ -1,0 +1,4 @@
+G_rect: stock and patched outputs identical; continuity  * ERROR IN CONTINUITY, PERCENT = 0.01 *
+G_circ: stock and patched outputs identical; continuity  * ERROR IN CONTINUITY, PERCENT = 0.00 *
+N_rect: stock and patched outputs identical; continuity  * ERROR IN CONTINUITY, PERCENT = 0.00 *
+N_circ: stock and patched outputs identical; continuity  * ERROR IN CONTINUITY, PERCENT = 0.00 *

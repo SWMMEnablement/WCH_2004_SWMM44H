@@ -1,0 +1,14 @@
+L_500: build 3.869% | build_lift 3.482% | build_carry 0.166% | build_carrylift -0.236% | 
+L_2000: build 2.541% | build_lift 0.971% | build_carry 1.506% | build_carrylift -0.080% | 
+L_8000: build 6.405% | build_lift 0.376% | build_carry 6.025% | build_carrylift -0.028% | 
+L_8000_6h: build 12.172% | build_lift 0.343% | build_carry 11.852% | build_carrylift -0.020% | 
+26 Transport runs; changed 19: closer to zero 14, further 5
+median |error| 0.701 -> 0.202
+  TRANS37    run 0: 2.533 -> -17.007
+  TRANS22    run 0: -135.869 -> -139.252
+  TRANS8     run 0: 1.698 -> -0.170
+  TRANS10    run 0: 1.457 -> -0.212
+  TRANS9     run 0: 1.499 -> -0.111
+  TRANS20    run 0: 0.678 -> -0.547
+  TRANS21    run 0: 0.678 -> -0.547
+  TRANS7     run 0: 0.944 -> -0.191

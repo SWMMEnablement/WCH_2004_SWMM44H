@@ -1,0 +1,68 @@
+== T2 as made (flap gate, creek flood; continuity / junction 30 max): stock | stage 33 fix | with submergence slope | gate patch (finding 15) | gate + stage 33 | gate + submergence slope
+ISUBEQ 0, 10 s, ISOL 0: 9.16% / 115.00 ft | 4.23% / 113.22 ft | -0.31% / 108.65 ft | 3.09% / 110.47 ft | -2.21% / 111.34 ft | -0.05% / 109.56 ft
+ISUBEQ 0, 10 s, ISOL 1: 9.77% / 115.00 ft | 1.17% / 112.01 ft | -0.36% / 108.65 ft | 3.13% / 106.98 ft | -2.63% / 111.33 ft | -0.10% / 110.04 ft
+ISUBEQ 0, 10 s, ISOL 2: 0.30% / 109.11 ft | 0.30% / 109.11 ft | 0.30% / 109.11 ft | 0.39% / 106.52 ft | 0.39% / 106.52 ft | 0.39% / 106.52 ft
+ISUBEQ 0, 1 s, ISOL 0: 7.43% / 115.00 ft | 4.36% / 115.00 ft | 0.04% / 108.90 ft | 1.96% / 115.00 ft | -2.00% / 115.00 ft | 0.06% / 108.00 ft
+ISUBEQ 0, 1 s, ISOL 1: 8.94% / 115.00 ft | 5.18% / 115.00 ft | -0.03% / 108.90 ft | 2.14% / 115.00 ft | -1.83% / 115.00 ft | 0.06% / 108.31 ft
+ISUBEQ 0, 1 s, ISOL 2: -0.05% / 108.58 ft | -0.05% / 108.58 ft | -0.05% / 108.58 ft | -0.05% / 106.55 ft | -0.05% / 106.55 ft | -0.05% / 106.55 ft
+ISUBEQ 1, 10 s, ISOL 0: 6.17% / 115.00 ft | 1.29% / 111.87 ft | 1.29% / 111.87 ft | 3.00% / 110.46 ft | -2.32% / 112.39 ft | -2.32% / 112.39 ft
+ISUBEQ 1, 10 s, ISOL 1: 9.08% / 115.00 ft | -0.84% / 111.22 ft | -0.84% / 111.22 ft | 3.10% / 106.80 ft | -2.55% / 111.16 ft | -2.55% / 111.16 ft
+ISUBEQ 1, 10 s, ISOL 2: 0.34% / 109.32 ft | 0.34% / 109.32 ft | 0.34% / 109.32 ft | 0.45% / 106.49 ft | 0.45% / 106.49 ft | 0.45% / 106.49 ft
+ISUBEQ 1, 1 s, ISOL 0: 8.27% / 115.00 ft | 2.28% / 113.07 ft | 2.28% / 113.07 ft | 2.08% / 115.00 ft | -1.85% / 115.00 ft | -1.85% / 115.00 ft
+ISUBEQ 1, 1 s, ISOL 1: 8.14% / 115.00 ft | 2.60% / 113.01 ft | 2.60% / 113.01 ft | 2.11% / 115.00 ft | -1.75% / 115.00 ft | -1.75% / 115.00 ft
+ISUBEQ 1, 1 s, ISOL 2: -0.05% / 108.58 ft | -0.05% / 108.58 ft | -0.05% / 108.58 ft | -0.05% / 106.54 ft | -0.05% / 106.54 ft | -0.05% / 106.54 ft
+== low creek, free weir (stage 33 cases): stock | with submergence slope
+KWEIR 1, crest 1.5 ft: 7.06% / 102.09 ft | -0.03% / 102.27 ft
+KWEIR 1, crest 2.0 ft: 28.17% / 102.18 ft | -0.03% / 102.75 ft
+KWEIR 1, crest 2.5 ft: 32.88% / 110.18 ft | -0.04% / 103.22 ft
+KWEIR 3, crest 1.5 ft: 8.47% / 102.09 ft | -0.03% / 102.29 ft
+KWEIR 3, crest 2.0 ft: 29.21% / 102.30 ft | -0.03% / 102.77 ft
+KWEIR 3, crest 2.5 ft: 32.18% / 102.91 ft | -0.04% / 103.24 ft
+KWEIR 5, crest 1.5 ft: 29.63% / 102.92 ft | -0.03% / 103.58 ft
+KWEIR 5, crest 2.0 ft: 31.77% / 103.44 ft | -0.03% / 104.04 ft
+KWEIR 5, crest 2.5 ft: 31.42% / 103.98 ft | -0.04% / 104.49 ft
+== IPTYP 3 pump from junction 30 to 41 in place of the weir, low creek: stock | fix_pump3 (ISOL 0, 1); ISOL 2 stock
+0, 15, 30 cfs at head differences -2.0  -3.0  -4.0 ft, ISOL 0: 4.95% / 103.86 ft | -0.03% / 103.81 ft
+0, 15, 30 cfs at head differences -2.0  -3.0  -4.0 ft, ISOL 1: 12.94% / 111.35 ft | -0.02% / 103.81 ft
+0, 15, 30 cfs at head differences -2.0  -3.0  -4.0 ft, ISOL 2: 0.00% / 103.82 ft
+0, 15, 30 cfs at head differences -2.5  -3.0  -3.5 ft, ISOL 0: 6.41% / 112.55 ft | -0.03% / 103.84 ft
+0, 15, 30 cfs at head differences -2.5  -3.0  -3.5 ft, ISOL 1: 13.78% / 115.00 ft | -0.02% / 103.84 ft
+0, 15, 30 cfs at head differences -2.5  -3.0  -3.5 ft, ISOL 2: -0.01% / 103.85 ft
+0, 15, 30 cfs at head differences -2.8  -3.0  -3.2 ft, ISOL 0: 6.33% / 112.20 ft | 0.01% / 103.86 ft
+0, 15, 30 cfs at head differences -2.8  -3.0  -3.2 ft, ISOL 1: 13.66% / 111.31 ft | 0.02% / 103.86 ft
+0, 15, 30 cfs at head differences -2.8  -3.0  -3.2 ft, ISOL 2: -0.01% / 103.97 ft
+0, 15, 30 cfs at head differences -3.5  -4.0  -4.5 ft, ISOL 0: 5.95% / 110.57 ft | -0.02% / 104.67 ft
+0, 15, 30 cfs at head differences -3.5  -4.0  -4.5 ft, ISOL 1: 13.35% / 111.60 ft | -0.02% / 104.67 ft
+0, 15, 30 cfs at head differences -3.5  -4.0  -4.5 ft, ISOL 2: -0.00% / 104.68 ft
+-- ledger, heads -2.5/-3.0/-3.5, ISOL 1, ledger
+steps 4319, water unaccounted 55067 ft3
+  junction 30 surcharged                              46339 ft3
+  junction 30 free                                     7874 ft3
+  junction 30 free, above 13 ft                         679 ft3
+  junction 30 surcharged, held at the crown             227 ft3
+  junction 30 free, held at the crown                   -52 ft3
+  largest: 6440 s, 157.2 ft3, depth 1.9200 from 4.5299
+  largest: 7020 s, -152.9 ft3, depth 2.6958 from 2.9860
+  largest: 7940 s, 149.4 ft3, depth 1.9200 from 2.0591
+-- ledger, heads -2.5/-3.0/-3.5, ISOL 1, ledgerp3
+steps 4319, water unaccounted -71 ft3
+  junction 30 surcharged                               -606 ft3
+  junction 30 free                                      536 ft3
+  largest: 4540 s, -18.5 ft3, depth 2.1226 from 2.1166
+  largest: 4010 s, -16.9 ft3, depth 1.9002 from 1.9122
+  largest: 4530 s, -16.1 ft3, depth 2.1166 from 2.1106
+== made-up test bank, stock vs both patches (run clock lines ignored)
+T1 changed: -2251.92% -> -2251.31%
+T1_ctl changed: -0.01% -> -0.02%
+T2 changed: 9.16% -> -0.31%
+T3 identical (-6.19)
+T3_11 identical (-0.13)
+T4_ac changed: -487.19% -> -487.19%
+T4_ft2 identical (-0.02)
+T5_x identical (-1.03)
+T5_z identical (-0.45)
+T6 identical (-4.23)
+== 164 Extran decks from SWMM4_january, 8 with weirs, 2 with IPTYP 3 pumps: stock vs both patches
+identical 162, changed 2
+EXAM4                                        0.01 ->     0.01   lines 1004/1004
+swmm4_EXAM4                                   0.1 ->      0.1   lines 1012/1012

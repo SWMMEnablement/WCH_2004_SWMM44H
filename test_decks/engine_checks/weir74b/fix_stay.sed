@@ -1,0 +1,1 @@
+s/^      IF(YT(J)-YCROWN(J).LE.0.0) THEN/      IF(YT(J)-YCROWN(J).LE.0.0.AND.(IT.EQ.0.OR.JCHECK(J).NE.IND(2))) THEN/

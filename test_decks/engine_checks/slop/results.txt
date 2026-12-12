@@ -1,0 +1,5 @@
+build main: exit 0; 0 order errors; ;  Percent flow continuity error.... 0.008 = (B-A)/B * 100
+slop/run.sh: line 6:  2206 Segmentation fault      timeout 60 $SWMM4_HOME/$b/swmm44h.exe $d.dat $d.$b.out < /dev/null > $d.$b.con 2>&1
+build loop: exit 139; 2 order errors; Segmentation fault; 
+build_slopfix main: exit 0; 0 order errors; ;  Percent flow continuity error.... 0.008 = (B-A)/B * 100
+build_slopfix loop: exit 0; 2 order errors; ERROR IN MODEL CONNECTIVITY; 

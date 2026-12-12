@@ -1,0 +1,37 @@
+== TRANS37 flow continuity: stock | carry (stage 32) | zero fallback only | every fallback
+base flow 1.0 cfs, slope 0.01: 2.533% | -17.007% | 0.058% | 0.058% 
+base flow 1.0 cfs, slope 0.1: -5.612% | -1.499% | -7.185% | -0.162% 
+base flow 1.0 cfs, slope 1.0: 0.790% | 0.009% | 0.070% | 0.070% 
+base flow 5.0 cfs, slope 0.01: 4.413% | -38.019% | 0.053% | 0.053% 
+base flow 5.0 cfs, slope 0.1: -4.540% | -2.261% | -6.558% | -0.071% 
+base flow 5.0 cfs, slope 1.0: 0.918% | 0.017% | 0.104% | 0.104% 
+== TRANS37, stock: what each fallback leaves unbalanced (last call of each step), against an inflow of 367,200 ft3
+slope 0.01: 2.533%; zero-flow: 1 steps, +9326 ft3
+slope 0.1: -5.612%; full-flow: 2 steps, -24174 ft3; zero-flow: 7 steps, +5202 ft3
+slope 1.0: 0.790%; zero-flow: 5 steps, +2661 ft3
+== lift-station decks (route45/make_lift.py): stock | lift patch (finding 44) | carry + lift | every fallback | every fallback + lift
+L_500: 3.869% | 3.482% | -0.236% | 0.399% | -0.002% |
+L_2000: 2.541% | 0.971% | -0.080% | 1.571% | -0.014% |
+L_8000: 6.405% | 0.376% | -0.028% | 6.050% | -0.001% |
+L_8000_6h: 12.172% | 0.343% | -0.020% | 11.872% | 0.003% |
+== the 2003 Transport decks: stock against every fallback
+26 Transport runs; changed 19: closer to zero 18, further 1
+median |error| 0.701 -> 0.057
+  TRANS22    run 0: -135.869 -> -139.738
+  TRANS37    run 0: 2.533 -> 0.058
+  TRANS2     run 0: -2.217 -> -0.325
+  TRANS8     run 0: 1.698 -> 0.027
+  TRANS10    run 0: 1.457 -> -0.001
+  TRANS9     run 0: 1.499 -> 0.057
+  TRANS40    run 0: -1.269 -> -0.001
+  TRANS7     run 0: 0.944 -> -0.005
+decks 51; ended normally: stock 26, patched 26; both 26
+of those that ran on stock: identical output 8; output differs 18
+decks with a summary-table value moving more than 1%: 0
+decks whose continuity checks change: 18
+== made-up Transport decks in engine/: stock against every fallback
+10 runs; changed 10: closer to zero 7, further 3
+median |error| 0.038 -> 0.025
+  furthest: psi/T10.dat                  run 0: 0.004 -> 0.025
+  furthest: psi/T12.dat                  run 0: -0.001 -> 0.021
+  furthest: psi/T11.dat                  run 0: 0.006 -> 0.024

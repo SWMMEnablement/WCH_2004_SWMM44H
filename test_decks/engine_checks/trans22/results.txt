@@ -1,0 +1,56 @@
+== TRANS22 by EPSIL: stock | balance fix (stage 38) | Newton fix | Newton + balance; (outflow ft3)
+EPSIL 0.0001: -135.869% (0.000E+00) | -139.738% (0.000E+00) | 18.585% (9.031E+01) | 4.035% (2.968E+01) |
+EPSIL 0.00001: 0.813% (0.000E+00) | -8.609% (0.000E+00) | 18.489% (8.943E+01) | 3.963% (2.933E+01) |
+EPSIL 0.000001: 17.680% (8.139E+01) | 2.344% (1.839E+01) | 18.487% (8.934E+01) | 2.416% (1.923E+01) |
+== TRANS22, box residual summed per conduit over the run
+-- box -135.869% 
+conduit 1: -169.8 ft3; conduit 2: -54.6 ft3; conduit 3: -122.5 ft3; conduit 4: -39.7 ft3; conduit 5: +0.0 ft3; conduit 6: -1.2 ft3; conduit 7: -65.6 ft3; conduit 8: -12.7 ft3; conduit 9: -49.6 ft3 | total -515.7
+-- bnwt 18.585% 
+conduit 1: +9.6 ft3; conduit 2: +8.7 ft3; conduit 3: +44.5 ft3; conduit 4: +10.9 ft3; conduit 5: +10.4 ft3; conduit 6: +15.9 ft3; conduit 7: -0.5 ft3; conduit 8: +0.4 ft3; conduit 9: +84.4 ft3 | total +184.1
+-- bnwtub 4.035% 
+conduit 1: +0.0 ft3; conduit 2: +0.2 ft3; conduit 3: +0.1 ft3; conduit 4: +0.0 ft3; conduit 5: +16.4 ft3; conduit 6: -0.0 ft3; conduit 7: -0.3 ft3; conduit 8: +0.4 ft3; conduit 9: +0.0 ft3 | total +16.8
+-- stock, conduit 1 at the end: time, box ft3, Q12, Q22, A12, A22
+   28800.0   1  -0.99579E+00   0.10000E-01   0.33614E-02   0.19777E-01   0.92932E-02
+== the 2003 Transport decks
+-- Newton fix alone
+26 Transport runs; changed 12: closer to zero 6, further 6
+median |error| 0.701 -> 0.707
+  TRANS22    run 0: -135.869 -> 18.585
+  TRANS6     run 0: 0.234 -> 0.344
+  TRANS45    run 0: 0.240 -> 0.144
+  TRANS9     run 0: 1.499 -> 1.439
+  TRANS7     run 0: 0.944 -> 0.973
+  TRANS10    run 0: 1.457 -> 1.440
+  TRANS8     run 0: 1.698 -> 1.681
+  TRANS20    run 0: 0.678 -> 0.689
+-- Newton fix + balance fix
+26 Transport runs; changed 19: closer to zero 19, further 0
+median |error| 0.701 -> 0.021
+  TRANS22    run 0: -135.869 -> 4.035
+  TRANS37    run 0: 2.533 -> 0.058
+  TRANS2     run 0: -2.217 -> -0.324
+  TRANS8     run 0: 1.698 -> -0.001
+  TRANS9     run 0: 1.499 -> 0.006
+  TRANS10    run 0: 1.457 -> 0.002
+  TRANS40    run 0: -1.269 -> -0.001
+  TRANS7     run 0: 0.944 -> -0.006
+decks 51; ended normally: stock 26, patched 26; both 26
+of those that ran on stock: identical output 8; output differs 18
+decks with a summary-table value moving more than 1%: 0
+decks whose continuity checks change: 18
+== made-up Transport decks in engine/: stock against Newton + balance, and against balance alone
+Newton + balance: 6 runs; changed 6: closer 6, further 0; median |error| 0.014 -> 0.000
+   furthest: psi/T12.dat run 0: -0.001 -> -0.000
+   furthest: psi/T10.dat run 0: 0.004 -> -0.000
+balance alone: 6 runs; changed 6: closer 3, further 3; median |error| 0.014 -> 0.021
+   furthest: psi/T10.dat run 0: 0.004 -> 0.025
+   furthest: psi/T12.dat run 0: -0.001 -> 0.021
+== stage 38's spike (T2, ISUBEQ 1, 1 s, ISOL 1, gate patch + Villemonte tail at 0.95): weir flow and chamber depth
+time, chamber depth now, a step before, iterations (ledger)
+13240.0 1.8066 1.7506 0 
+13241.0 1.8694 1.8066 0 
+13242.0 1.9453 1.8694 0 
+13243.0 15.0000 1.9453 * 3
+13244.0 6.8481 15.0000 * 30
+weir, last record of each half step: time, IT, Y1, Y2, crest, head, DIR, QP
+   13243.5  0  115.0000  106.7591  102.0000    8.2409    1.0000     0.000

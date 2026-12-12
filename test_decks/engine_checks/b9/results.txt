@@ -1,0 +1,14 @@
+== build
+asc_all: outflow 7.2012E+04 | 289 records, volume 72015 ft3, first 0/0/0 0.000 h; 1/1/1994 0.083 h
+asc_wet: outflow 7.2012E+04 | 24 records, volume 71397 ft3, first 1/1/1994 0.167 h; 1/1/1994 0.250 h
+bin_all: outflow 7.2012E+04 | 289 records, volume 72014 ft3, first 1994001 0 s; 1994001 300 s
+bin_wet: outflow 7.2012E+04 | 24 records, volume 71396 ft3, first 1994001 600 s; 1994001 900 s
+late19961231: outflow 7.2012E+04 | 289 records, volume 72014 ft3, first 1996001 86100 s; 1997001 0 s
+late19951231: outflow 7.2012E+04 | 289 records, volume 72014 ft3, first 1995365 86100 s; 1996001 0 s
+== build_b9fix
+asc_all: outflow 7.2012E+04 | 289 records, volume 72015 ft3, first 1/1/1994 0.000 h; 1/1/1994 0.083 h
+asc_wet: outflow 7.2012E+04 | 24 records, volume 71397 ft3, first 1/1/1994 0.167 h; 1/1/1994 0.250 h
+bin_all: outflow 7.2012E+04 | 289 records, volume 72014 ft3, first 1994001 0 s; 1994001 300 s
+bin_wet: outflow 7.2012E+04 | 24 records, volume 71396 ft3, first 1994001 600 s; 1994001 900 s
+late19961231: outflow 7.2012E+04 | 289 records, volume 72014 ft3, first 1996366 86100 s; 1997001 0 s
+late19951231: outflow 7.2012E+04 | 289 records, volume 72014 ft3, first 1995365 86100 s; 1996001 0 s
