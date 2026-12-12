@@ -1,0 +1,21 @@
+== TRANS37 (one 1000-ft power-function channel, QFULL 18.8 cfs, inflow 1 -> 100 -> 1 cfs): flow continuity / final surcharge storage ft3 / outflow ft3
+slope 0.01: build 2.533% / 8.702E+04 / 1.892E+05 | build_carry -17.007% / 5.640E+04 / 1.570E+05 | build_carryf -17.007% / 5.640E+04 / 1.570E+05 |
+slope 0.1: build -5.612% / 0.000E+00 / 3.393E+05 | build_carry -1.499% / 0.000E+00 / 3.526E+05 | build_carryf -1.499% / 0.000E+00 / 3.526E+05 |
+slope 1.0: build 0.790% / 0.000E+00 / 3.680E+05 | build_carry 0.009% / 0.000E+00 / 3.651E+05 | build_carryf 0.009% / 0.000E+00 / 3.651E+05 |
+== T2 as made (continuity / junction 30 max): stock | fix_dqdh_sub | gate patch + fix_dqdh_sub
+AMEN 12.57, weir top 10.0 ft, ISUBEQ 0, ISOL 0: 9.16% / 115.00 ft | -0.31% / 108.65 ft | -0.05% / 109.56 ft
+AMEN 12.57, weir top 10.0 ft, ISUBEQ 0, ISOL 2: 0.30% / 109.11 ft | 0.30% / 109.11 ft | 0.39% / 106.52 ft
+AMEN 12.57, weir top 10.0 ft, ISUBEQ 1, ISOL 0: 6.17% / 115.00 ft | 1.29% / 111.87 ft | -2.32% / 112.39 ft
+AMEN 12.57, weir top 10.0 ft, ISUBEQ 1, ISOL 2: 0.34% / 109.32 ft | 0.34% / 109.32 ft | 0.45% / 106.49 ft
+AMEN 100, weir top 10.0 ft, ISUBEQ 1, ISOL 0: 4.58% / 115.00 ft | 1.23% / 111.99 ft | -2.75% / 111.15 ft
+AMEN 100, weir top 10.0 ft, ISUBEQ 1, ISOL 2: 0.38% / 108.92 ft | 0.38% / 108.92 ft | 0.48% / 106.44 ft
+AMEN 500, weir top 10.0 ft, ISUBEQ 1, ISOL 0: 9.52% / 115.00 ft | 3.65% / 111.27 ft | -1.43% / 111.46 ft
+AMEN 500, weir top 10.0 ft, ISUBEQ 1, ISOL 2: 0.61% / 108.67 ft | 0.61% / 108.67 ft | 0.70% / 106.40 ft
+AMEN 2000, weir top 10.0 ft, ISUBEQ 1, ISOL 0: 8.31% / 115.00 ft | 2.36% / 110.94 ft | -0.45% / 110.62 ft
+AMEN 2000, weir top 10.0 ft, ISUBEQ 1, ISOL 2: 1.09% / 108.25 ft | 1.09% / 108.25 ft | 1.12% / 106.07 ft
+AMEN 12.57, weir top 20.0 ft, ISUBEQ 0, ISOL 0: -6.76% / 115.00 ft | -0.32% / 108.71 ft | -0.05% / 111.37 ft
+AMEN 12.57, weir top 20.0 ft, ISUBEQ 0, ISOL 2: 0.32% / 108.97 ft | 0.32% / 108.97 ft | 0.39% / 106.52 ft
+AMEN 12.57, weir top 20.0 ft, ISUBEQ 1, ISOL 0: -6.76% / 115.00 ft | 2.28% / 112.15 ft | -6.30% / 114.53 ft
+AMEN 12.57, weir top 20.0 ft, ISUBEQ 1, ISOL 2: 0.35% / 109.68 ft | 0.35% / 109.68 ft | 0.45% / 106.49 ft
+== weirs by submergence option in the 2003 Extran decks (field 9 of G1; blank means 0)
+     30 ISUBEQ 0 or blank
