@@ -1,0 +1,43 @@
+46i\
+      DIMENSION CARRY(NET),RNEWC(NET),TSTEP(NET)\
+      SAVE CARRY,RNEWC,TSTEP
+169a\
+      IF(TIME.NE.TSTEP(M)) THEN\
+         CARRY(M) = RNEWC(M)\
+         TSTEP(M) = TIME\
+         ENDIF\
+      PAP = 0.0\
+      IF(CARRY(M).GT.0.0) PAP = AMIN1(CARRY(M),AMAX1(0.0,-C2))\
+      IF(CARRY(M).LT.0.0) PAP = AMAX1(CARRY(M),\
+     +   AMIN1(0.0,-C1(M)*ALFMAX(NTPE)-P4(M)-C2))\
+      RNEWC(M) = CARRY(M) - PAP\
+      C2    = C2 + PAP
+280a\
+      IF(TIME.NE.TSTEP(M)) THEN\
+         CARRY(M) = RNEWC(M)\
+         TSTEP(M) = TIME\
+         ENDIF\
+      PAP = 0.0\
+      IF(CARRY(M).GT.0.0) PAP = AMIN1(CARRY(M),AMAX1(0.0,-C2))\
+      IF(CARRY(M).LT.0.0) PAP = AMAX1(CARRY(M),\
+     +   AMIN1(0.0,-C1(M)*ALFMAX(NTPE)-P4(M)-C2))\
+      RNEWC(M) = CARRY(M) - PAP\
+      C2    = C2 + PAP
+210i\
+      RNEWC(M) = CARRY(M)-PAP+Q(M,2,2)/QFULL(M)+C1(M)*A(M,2,2)/AFULL(M)+C2
+221i\
+      RNEWC(M) = CARRY(M)-PAP+Q(M,2,2)/QFULL(M)+C1(M)*A(M,2,2)/AFULL(M)+C2
+231i\
+      RNEWC(M) = CARRY(M)-PAP+Q(M,2,2)/QFULL(M)+C1(M)*A(M,2,2)/AFULL(M)+C2
+401i\
+      RNEWC(M) = CARRY(M)-PAP+Q(M,2,2)/QFULL(M)+C1(M)*A(M,2,2)/AFULL(M)+C2
+408i\
+      RNEWC(M) = CARRY(M)-PAP+Q(M,2,2)/QFULL(M)+C1(M)*A(M,2,2)/AFULL(M)+C2
+414i\
+      RNEWC(M) = CARRY(M)-PAP+Q(M,2,2)/QFULL(M)+C1(M)*A(M,2,2)/AFULL(M)+C2
+502i\
+      RNEWC(M) = CARRY(M)-PAP+Q(M,2,2)/QFULL(M)+C1(M)*A(M,2,2)/AFULL(M)+C2
+510i\
+      RNEWC(M) = CARRY(M)-PAP+Q(M,2,2)/QFULL(M)+C1(M)*A(M,2,2)/AFULL(M)+C2
+516i\
+      RNEWC(M) = CARRY(M)-PAP+Q(M,2,2)/QFULL(M)+C1(M)*A(M,2,2)/AFULL(M)+C2
