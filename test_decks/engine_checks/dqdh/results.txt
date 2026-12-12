@@ -62,7 +62,7 @@ T4_ft2 identical (-0.02)
 T5_x identical (-1.03)
 T5_z identical (-0.45)
 T6 identical (-4.23)
-== 164 Extran decks from january5_2003_examples, 8 with weirs, 2 with IPTYP 3 pumps: stock vs both patches
+== 164 Extran decks from SWMM4_january, 8 with weirs, 2 with IPTYP 3 pumps: stock vs both patches
 identical 162, changed 2
 EXAM4                                        0.01 ->     0.01   lines 1004/1004
 swmm4_EXAM4                                   0.1 ->      0.1   lines 1012/1012

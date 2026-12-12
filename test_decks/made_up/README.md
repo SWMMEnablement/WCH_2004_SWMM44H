@@ -2,7 +2,7 @@
 
 Ten small Extran models, each built around one device that a finding in
 "SWMM 4.4H in Lean: running findings" is about. None of the 276 decks in
-the 1729 corpus folder `january5_2003_examples` that run on this engine
+the 1729 corpus folder `SWMM4_january` that run on this engine
 uses an end-contracted weir, a power-function storage junction or ISOL 2,
 and the few that use the other devices never reach the conditions that
 make the findings large. These decks do.

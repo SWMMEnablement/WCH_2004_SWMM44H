@@ -5,10 +5,10 @@
 # summary Extran prints at the end of each run. itlog.sed logs every surcharge iteration to unit 87;
 # fix_abs.sed makes the convergence test sum |SUMQS| instead of SUMQS (tried, not adopted).
 # Writes table.csv (one row per deck) beside results.txt.
-# usage: sh run.sh <january5_2003_examples>   (about 4 minutes on 2 cores)
+# usage: sh run.sh <SWMM4_january>   (about 4 minutes on 2 cores)
 : "${SWMM4_HOME:?set SWMM4_HOME to the folder that holds build/, made by build_swmm44h.sh}"; export SWMM4_HOME; S=$1
 D=$(cd $(dirname $0); pwd); cd $D; E=$(cd $D/..; pwd); B=$SWMM4_HOME/build
-[ -d "$S" ] || { echo "usage: sh run.sh <january5_2003_examples>"; exit 1; }
+[ -d "$S" ] || { echo "usage: sh run.sh <SWMM4_january>"; exit 1; }
 sh $E/pscale/build_multi.sh itlog XROUTE.FOR=$D/itlog.sed YROUTE.FOR=$D/itlog.sed >/dev/null
 sh $E/pscale/build_multi.sh itabs XROUTE.FOR=$D/itlog.sed YROUTE.FOR=$D/itlog.sed XROUTE.FOR=$D/fix_abs.sed YROUTE.FOR=$D/fix_abs.sed >/dev/null
 sh $E/pscale/build_multi.sh itds XROUTE.FOR=$D/itlog.sed YROUTE.FOR=$D/itlog.sed BOUND.FOR=$E/dqdh/fix_dqdh_sub.sed >/dev/null

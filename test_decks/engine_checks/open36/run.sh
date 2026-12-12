@@ -3,10 +3,10 @@
 # then with the conduit slope raised tenfold and a hundredfold so it no longer surcharges, and with a
 # carry that is dropped while ROUTE sees the conduit full (fix_carry_free.sed). (2) T2 with Villemonte
 # submergence (ISUBEQ 1): manhole area, the weir top (so it never becomes an orifice), against ISOL 2.
-# usage: sh run.sh <january5_2003_examples>   (about 1 minute)
+# usage: sh run.sh <SWMM4_january>   (about 1 minute)
 : "${SWMM4_HOME:?set SWMM4_HOME to the folder that holds build/, made by build_swmm44h.sh}"; export SWMM4_HOME; S=$1
 D=$(cd $(dirname $0); pwd); cd $D; E=$(cd $D/..; pwd); B=$SWMM4_HOME/build; T2=${T2:-$D/../../made_up/T2.dat}
-[ -d "$S" ] || { echo "usage: sh run.sh <january5_2003_examples>"; exit 1; }
+[ -d "$S" ] || { echo "usage: sh run.sh <SWMM4_january>"; exit 1; }
 G=$E/extran/weir/fix_gate.sed; [ -f $G ] || G=$E/weirpulse/fix_gate.sed
 sh $E/pscale/build_multi.sh carry ROUTE.FOR=$E/route45/fix_carry.sed >/dev/null
 sh $E/pscale/build_multi.sh carryf ROUTE.FOR=$E/route45/fix_carry_free.sed >/dev/null

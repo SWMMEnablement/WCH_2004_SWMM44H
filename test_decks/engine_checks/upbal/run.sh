@@ -4,10 +4,10 @@
 # keeps that point and moves the upstream area A12 by the residual over DXDT*(1-WT), which closes
 # the balance exactly (Lean: Stage31.upbal_closes). fix_upbal.sed does it for the zero fallback only.
 # fbinstr.sed logs each fallback's residual volume to unit 87 (fbsum.py adds them up).
-# usage: sh run.sh <january5_2003_examples>   (about 3 minutes on 2 cores)
+# usage: sh run.sh <SWMM4_january>   (about 3 minutes on 2 cores)
 : "${SWMM4_HOME:?set SWMM4_HOME to the folder that holds build/, made by build_swmm44h.sh}"; export SWMM4_HOME; S=$1
 D=$(cd $(dirname $0); pwd); cd $D; E=$(cd $D/..; pwd); B=$SWMM4_HOME/build
-[ -d "$S" ] || { echo "usage: sh run.sh <january5_2003_examples>"; exit 1; }
+[ -d "$S" ] || { echo "usage: sh run.sh <SWMM4_january>"; exit 1; }
 sh $E/pscale/build_multi.sh upbal ROUTE.FOR=$D/fix_upbal.sed >/dev/null
 sh $E/pscale/build_multi.sh uball ROUTE.FOR=$D/fix_upbal_all.sed >/dev/null
 sh $E/pscale/build_multi.sh fbi ROUTE.FOR=$D/fbinstr.sed >/dev/null

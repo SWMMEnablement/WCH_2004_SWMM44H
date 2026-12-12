@@ -6,10 +6,10 @@
 # (2) The finding 45 carry on TRANS37: stood down while the upstream element stores surcharge
 # (fix_carry_surge.sed), or clipped so it never pushes the solve into a fallback (fix_carry_clip.sed);
 # qlog.sed logs the conduit's inflow, outflow and end areas after each ROUTE call.
-# usage: sh run.sh <january5_2003_examples>   (about 3 minutes)
+# usage: sh run.sh <SWMM4_january>   (about 3 minutes)
 : "${SWMM4_HOME:?set SWMM4_HOME to the folder that holds build/, made by build_swmm44h.sh}"; export SWMM4_HOME; S=$1
 D=$(cd $(dirname $0); pwd); cd $D; E=$(cd $D/..; pwd); B=$SWMM4_HOME/build; T2=${T2:-$D/../../made_up/T2.dat}
-[ -d "$S" ] || { echo "usage: sh run.sh <january5_2003_examples>"; exit 1; }
+[ -d "$S" ] || { echo "usage: sh run.sh <SWMM4_january>"; exit 1; }
 G=$E/extran/weir/fix_gate.sed; [ -f $G ] || G=$E/weirpulse/fix_gate.sed
 cat $G $E/dqdh/fix_dqdh_sub.sed > gds.sed; cat $G $D/fix_dqdh_vil.sed > gdv.sed
 sh $E/pscale/build_multi.sh ds BOUND.FOR=$E/dqdh/fix_dqdh_sub.sed >/dev/null

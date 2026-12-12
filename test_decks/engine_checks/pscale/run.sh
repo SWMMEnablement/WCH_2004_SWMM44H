@@ -3,7 +3,7 @@
 # reaches an F descriptor; EXAM41 (from the 2003 examples) is run on the stock build, on finding 13's
 # patch, with the format fixed, and with the junction volume booked once per step; with the 2003
 # folder given, all its Extran decks are compared (about 2 minutes on 2 cores).
-# usage: sh engine/pscale/run.sh <WCH_2004 folder> <january5_2003_examples folder>
+# usage: sh engine/pscale/run.sh <WCH_2004 folder> <SWMM4_january folder>
 : "${SWMM4_HOME:?set SWMM4_HOME to the folder that holds build/, made by build_swmm44h.sh}"; export SWMM4_HOME; W=$1; S=$2
 D=$(cd $(dirname $0); pwd); cd $D
 cat fix_vleft2.sed fix_scale.sed > out13s.sed

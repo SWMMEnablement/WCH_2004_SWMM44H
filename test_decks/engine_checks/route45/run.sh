@@ -2,7 +2,7 @@
 # Finding 45, a trial patch: when ROUTE falls back (zero or full flow, or the old values), the
 # balance it leaves unmet (normalized: PS + C1*ALPHA + C2) is carried into the conduit's next time
 # step (fix_carry.sed). Run on the lift-station decks of engine/tstor and on the 2003 Transport decks.
-# usage: sh engine/route45/run.sh <january5_2003_examples folder>
+# usage: sh engine/route45/run.sh <SWMM4_january folder>
 : "${SWMM4_HOME:?set SWMM4_HOME to the folder that holds build/, made by build_swmm44h.sh}"; export SWMM4_HOME; S=$1
 D=$(cd $(dirname $0); pwd); cd $D; E=$(cd $D/..; pwd)
 sh $E/pscale/build_multi.sh carry ROUTE.FOR=$D/fix_carry.sed >/dev/null

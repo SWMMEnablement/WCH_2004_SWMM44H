@@ -5,10 +5,10 @@
 # ROUTE's dry-conduit shortcut fire only on an empty conduit (tried, no effect). Also: the 2003 and
 # made-up Transport decks, the storage and lift decks with findings 43 and 44's patches, and the
 # one-step spike left by stage 38's Villemonte tail.
-# usage: sh run.sh <january5_2003_examples>   (about 4 minutes on 2 cores)
+# usage: sh run.sh <SWMM4_january>   (about 4 minutes on 2 cores)
 : "${SWMM4_HOME:?set SWMM4_HOME to the folder that holds build/, made by build_swmm44h.sh}"; export SWMM4_HOME; S=$1
 D=$(cd $(dirname $0); pwd); cd $D; E=$(cd $D/..; pwd); B=$SWMM4_HOME/build; T2=${T2:-$D/../../made_up/T2.dat}
-[ -d "$S" ] || { echo "usage: sh run.sh <january5_2003_examples>"; exit 1; }
+[ -d "$S" ] || { echo "usage: sh run.sh <SWMM4_january>"; exit 1; }
 UB=$E/upbal/fix_upbal_all.sed; LI=$E/tstor/fix_liftinit.sed; [ -f $LI ] || LI=$E/route45/fix_liftinit.sed
 CL=$E/tstor/fix_clip.sed
 sh $E/pscale/build_multi.sh uball ROUTE.FOR=$UB >/dev/null
